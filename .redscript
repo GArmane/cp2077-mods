@@ -1,0 +1,7 @@
+source_roots = [
+  ".",
+  "{REDSCRIPT_GAME_DIR}/red4ext/plugins",
+]
+
+[format]
+max_width = 80

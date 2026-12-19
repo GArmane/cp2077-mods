@@ -1,5 +1,4 @@
-// Adds weight (lb) to consumables. Requires TweakXL and redscript.
-module ConsumableWeight
+module WeightYouDown.Consumables
 
 public class ConsumableWeightTweak extends ScriptableTweak {
     protected cb func OnApply() -> Void {

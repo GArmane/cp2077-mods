@@ -1,0 +1,15 @@
+WeightYouDown.SingleStack_StatModifier:
+  $type: gamedataConstantStatModifier_Record
+  value: 1
+  modifierType: Additive
+  statType: BaseStats.MaxStacks
+
+WeightYouDown.SingleStack:
+  $type: gamedataStatModifierGroup_Record
+  drawBasedOnStatType: False
+  optimiseCombinedModifiers: False
+  relatedModifierGroups: []
+  saveBasedOnStatType: False
+  statModsLimit: -1
+  statModifiers:
+    - WeightYouDown.SingleStack_StatModifier

@@ -1,0 +1,10 @@
+{
+  "customWeaponRosterEnabled": true,
+  "customWeaponRosterMagazineVisualizationOptions": 1,
+  "customWeaponRosterWeapoinIconVisualizationOptions": 1,
+  "discardAmmoEnabled": true,
+  "discardAmmoMode": 1,
+  "noAutoReloadEnabled": true,
+  "reloadTimeDilationEnabled": false,
+  "debugEnabled": false
+}

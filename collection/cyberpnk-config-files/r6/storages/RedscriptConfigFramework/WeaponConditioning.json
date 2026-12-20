@@ -39,7 +39,7 @@
   "weapon.Durability_Crafting_Min": 70.0,
   "weapon.Durability_Crafting_Max": 90.0,
   "weapon.conditionalDamageMode": 2,
-  "weapon.conditionalDamageScaleValue": 80.0,
+  "weapon.conditionalDamageScaleValue": 30.0,
   "weapon.isConditionAffectPrice": true,
   "weapon.isConsiderProjectilesPerShot": false,
   "weapon.isTierDegradable": false,

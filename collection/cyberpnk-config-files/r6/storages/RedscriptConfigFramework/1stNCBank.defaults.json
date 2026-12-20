@@ -1,7 +1,0 @@
-{
-  "enableWeeklyStatement": true,
-  "statementDay": 4,
-  "statementHour": 8,
-  "debugON": false,
-  "dcHitWindowSec": 30
-}

@@ -8,7 +8,7 @@
   "bodyEnergyBonus": 2000.0,
   "reflexCooldownReduction": 40.0,
   "reflexCostReduction": 40.0,
-  "staminaRegenRate": 2.8,
+  "staminaRegenRate": 2.78,
   "regenDelayCooldownMinutes": 10,
   "actionCooldownPenalty": 5.0,
   "energyCostPerStamina": 0.25,

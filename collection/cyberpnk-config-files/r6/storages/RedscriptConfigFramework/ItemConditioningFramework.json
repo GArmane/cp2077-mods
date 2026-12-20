@@ -1,0 +1,7 @@
+{
+  "EnableGameLog": false,
+  "ShowVendorServiceFeeInToolTip": false,
+  "ShowVendorServiceFeeAtButton": true,
+  "ShowVendorDiscount": true,
+  "SortVendorStockAscending": 1
+}

@@ -184,5 +184,11 @@
   "fleetPeriodModdedNorthOak": 0,
   "fleetPeriodModdedNorthside": 0,
   "fleetPeriodModdedPacifica": 0,
-  "fleetPeriodModdedSantoDomingo": 0
+  "fleetPeriodModdedSantoDomingo": 0,
+  "badlandsBus": 1,
+  "pacificaBus": 3,
+  "jsonGroup|CivilianTrafficBikes|Premium Muramasa (night)": 10,
+  "jsonGroup|CivilianTrafficBikes|Premium bikes": 10,
+  "jsonGroup|CivilianTrafficBikes|Mid-range bikes": 10,
+  "jsonGroup|CivilianTrafficBikes|Regular Apollo (day)": 10
 }

@@ -24,7 +24,7 @@
   "concussionPillPrice": 300,
   "painkillerPrice": 400,
   "healingSleepClearsTier": 1,
-  "doctorVisitMinutes": 120,
-  "doctorCostBase": 200,
+  "doctorVisitMinutes": 30,
+  "doctorCostBase": 500,
   "doctorCostMult": 1.0
 }

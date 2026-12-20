@@ -14,14 +14,13 @@ public class WeightYouDown extends ScriptableSystem {
         .GetScriptableSystemsContainer(GetGameInstance())
         .Get(n"WeightYouDown.Core.WeightYouDown") as WeightYouDown;
 
-    public static func GetConfig() -> ref<RSC_Config> {
+    public static func GetConfig() -> ref<WYD_Config> {
         let system: ref<WeightYouDown> = WeightYouDown.Get();
         if !IsDefined(system) { return new WYD_Config(); }
         return system.m_config;
     }
-
+~
     public func OnAttach() -> Void {
-      let gi: GameInstance = this.GetGameInstance();
       this.m_config = new WYD_Config() as WYD_Config;
       this.m_provider = new WYD_RCFProvider();
       GameInstance.GetCallbackSystem()
@@ -34,7 +33,7 @@ public class WeightYouDown extends ScriptableSystem {
             this.GetGameInstance(),
             ToString(WYD_GetModName()),
             WYD_GetModNameString(),
-            WYD_GetModDescription,
+            WYD_GetModDescription(),
             this.m_provider,
         );
         ModLog(WYD_GetModName(), "Registered Weight You Down");

@@ -1,0 +1,32 @@
+{
+  "modId": "weight-you-down",
+  "displayName": "Weight You Down",
+  "description": "Configure player base carry weight and how much items weight you down.",
+  "tabs": [
+    {
+      "name": "General",
+      "sections": [
+        {
+          "name": "Functions",
+          "rows": [
+            {
+              "kind": "toggle",
+              "key": "enabled",
+              "label": "Enabled",
+              "tooltip": "Master toggle. Disable and the entire mod is turned off.",
+              "default": true
+            },
+            {
+              "kind": "dropdown",
+              "key": "playerCarryWeightMode",
+              "label": "Player Carry Weight Penalty",
+              "tooltip": "Vanilla base carry capacity is 200 lb / 90 kg.\nOff: no carry weight penalty applied.\nPartial: 150 lb / 68.00 kg.\nFull: 100 lb / 45.00 kg.\nHarsh: 50 lb / 22.50 kg.",
+              "options": ["Off", "Partial", "Full", "Harsh"],
+              "default": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

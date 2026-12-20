@@ -1,9 +1,9 @@
 module WeightYouDown.RCFProvider
 
-import RedscriptConfigFramework.*;
-import Codeware.Localization.*;
+import RedscriptConfigFramework.*
+import Codeware.Localization.*
 
-import WeightYouDown.Config.WYD_Config;
+import WeightYouDown.Config.WYD_Config
 
 public class WYD_RCFProvider extends DVRCF_Provider {
     private let m_gameInstance: GameInstance;

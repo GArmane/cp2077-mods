@@ -2,9 +2,9 @@ module WeightYouDown.Core
 
 import RedscriptConfigFramework.*
 
-import WeightYouDown.Config.WYD_Config;
-import WeightYouDown.RCFProvider.WYD_RCFProvider;
-import WeightYouDown.Types.{WYD_GetModName, WYD_GetModNameString, WYD_GetModDescription};
+import WeightYouDown.Config.WYD_Config
+import WeightYouDown.RCFProvider.WYD_RCFProvider
+import WeightYouDown.Types.{WYD_GetModName, WYD_GetModNameString, WYD_GetModDescription}
 
 public class WeightYouDown extends ScriptableSystem {
     private let m_config: ref<WYD_Config>;

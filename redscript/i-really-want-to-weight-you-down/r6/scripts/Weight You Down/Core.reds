@@ -19,7 +19,7 @@ public class WeightYouDown extends ScriptableSystem {
         if !IsDefined(system) { return new WYD_Config(); }
         return system.m_config;
     }
-~
+
     public func OnAttach() -> Void {
       this.m_config = new WYD_Config() as WYD_Config;
       this.m_provider = new WYD_RCFProvider();

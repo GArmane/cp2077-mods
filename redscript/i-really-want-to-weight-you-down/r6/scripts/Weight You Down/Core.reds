@@ -23,19 +23,5 @@ public class WeightYouDown extends ScriptableSystem {
     public func OnAttach() -> Void {
       this.m_config = new WYD_Config() as WYD_Config;
       this.m_provider = new WYD_RCFProvider();
-      GameInstance.GetCallbackSystem()
-        .RegisterCallback(n"Session/Ready", this, n"OnSessionReady")
-        .SetLifetime(CallbackLifetime.Forever);
-    }
-
-    protected cb func OnSessionReady(event: ref<GameSessionEvent>) -> Void {
-        DVRCF.Register(
-            this.GetGameInstance(),
-            ToString(WYD_GetModName()),
-            WYD_GetModNameString(),
-            WYD_GetModDescription(),
-            this.m_provider,
-        );
-        ModLog(WYD_GetModName(), "Registered Weight You Down");
     }
 }

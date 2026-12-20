@@ -1,6 +1,7 @@
 source_roots = [
   ".",
   "{REDSCRIPT_GAME_DIR}/red4ext/plugins",
+  "{REDSCRIPT_GAME_DIR}/r6/scripts"
 ]
 
 [format]

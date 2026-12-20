@@ -1,0 +1,127 @@
+WeightYouDown.StatusEffectTypes.CarryCapacityModifier:
+  $type: gamedataStatusEffectType_Record
+  enumName: WeightYouDownCarryCapacityModifier
+  enumComment: 'Permanent carry capacity modifier.'
+
+# Partial penalty.
+WeightYouDown.StatusEffect.CarryCapacityModifier_Partial:
+  $type: gamedataConstantStatModifier_Record
+  value: -50
+  modifierType: Additive
+  statType: BaseStats.CarryCapacity
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Partial_StatsPackage:
+  $type: gamedataGameplayLogicPackage_Record
+  stackable: False
+  animationWrapperOverrides: []
+  effectors: []
+  items: []
+  statPools: []
+  stats:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Partial
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Partial_Record:
+  $type: gamedataStatusEffect_Record
+  duration: BaseStats.InfiniteDuration
+  dynamicDuration: False
+  isAffectedByTimeDilationNPC: True
+  isAffectedByTimeDilationPlayer: True
+  maxStacks: WeightYouDown.SingleStack
+  reapplyPackagesOnMaxStacks: False
+  removeAllStacksWhenDurationEnds: False
+  removeOnStoryTier: False
+  replicated: True
+  savable: True
+  statusEffectType: WeightYouDown.StatusEffectTypes.CarryCapacityModifier
+  stopActiveSfxOnDeactivate: True
+  immunityStats: []
+  debugTags: []
+  gameplayTags:
+    - WeightYouDown
+    - WeightYouDown_Partial
+  packages:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Partial_StatsPackage
+  SFX: []
+  VFX: []
+
+# Full penalty.
+WeightYouDown.StatusEffect.CarryCapacityModifier_Full:
+  $type: gamedataConstantStatModifier_Record
+  value: -100
+  modifierType: Additive
+  statType: BaseStats.CarryCapacity
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Full_StatsPackage:
+  $type: gamedataGameplayLogicPackage_Record
+  stackable: False
+  animationWrapperOverrides: []
+  effectors: []
+  items: []
+  statPools: []
+  stats:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Full
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Full_Record:
+  $type: gamedataStatusEffect_Record
+  duration: BaseStats.InfiniteDuration
+  dynamicDuration: False
+  isAffectedByTimeDilationNPC: True
+  isAffectedByTimeDilationPlayer: True
+  maxStacks: WeightYouDown.SingleStack
+  reapplyPackagesOnMaxStacks: False
+  removeAllStacksWhenDurationEnds: False
+  removeOnStoryTier: False
+  replicated: True
+  savable: True
+  statusEffectType: WeightYouDown.StatusEffectTypes.CarryCapacityModifier
+  stopActiveSfxOnDeactivate: True
+  immunityStats: []
+  debugTags: []
+  gameplayTags:
+    - WeightYouDown
+    - WeightYouDown_Full
+  packages:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Full_StatsPackage
+  SFX: []
+  VFX: []
+
+# Harsh penalty.
+WeightYouDown.StatusEffect.CarryCapacityModifier_Harsh:
+  $type: gamedataConstantStatModifier_Record
+  value: -150
+  modifierType: Additive
+  statType: BaseStats.CarryCapacity
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Harsh_StatsPackage:
+  $type: gamedataGameplayLogicPackage_Record
+  stackable: False
+  animationWrapperOverrides: []
+  effectors: []
+  items: []
+  statPools: []
+  stats:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Harsh
+
+WeightYouDown.StatusEffect.CarryCapacityModifier_Harsh_Record:
+  $type: gamedataStatusEffect_Record
+  duration: BaseStats.InfiniteDuration
+  dynamicDuration: False
+  isAffectedByTimeDilationNPC: True
+  isAffectedByTimeDilationPlayer: True
+  maxStacks: WeightYouDown.SingleStack
+  reapplyPackagesOnMaxStacks: False
+  removeAllStacksWhenDurationEnds: False
+  removeOnStoryTier: False
+  replicated: True
+  savable: True
+  statusEffectType: WeightYouDown.StatusEffectTypes.CarryCapacityModifier
+  stopActiveSfxOnDeactivate: True
+  immunityStats: []
+  debugTags: []
+  gameplayTags:
+    - WeightYouDown
+    - WeightYouDown_Harsh
+  packages:
+    - WeightYouDown.StatusEffect.CarryCapacityModifier_Harsh_StatsPackage
+  SFX: []
+  VFX: []

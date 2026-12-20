@@ -1,6 +1,6 @@
 module WeightYouDown.Config
 
-import WeightYouDown.Types.*;
+import WeightYouDown.Types.*
 
 public class WYD_Config {
     public let enabled: Bool = true;

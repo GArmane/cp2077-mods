@@ -1,7 +1,0 @@
-## --- EDIT THE VALUES ON THE LEFT | VANILLA VALUES ARE ON THE RIGHT --- ##
-
-## BIG MAG | Tier 1 to 5
-Items.ARSMGLMGMod1_Base_inline0.value: 0.1		# Mag capacity bonus            | VANILLA = 0.15
-Items.ARSMGLMGMod1_Base_inline1.value: 0.1		# Mag capacity bonus per tier   | VANILLA = 0.1
-
-Items.ARSMGLMGMod1_Base_inline2.value: 0.1		# Reload time reduction         | VANILLA = 0.2

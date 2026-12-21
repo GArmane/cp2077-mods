@@ -1,7 +1,0 @@
-## --- EDIT THE VALUES ON THE LEFT | VANILLA VALUES ARE ON THE RIGHT --- ##
-
-## PARALLAX | Tier 1 to 5
-Items.HGMod3_Base_LowTier_inline0.value: 15.0		    # Effective Range                   | VANILLA = 11.0
-Items.HGMod3_Base_LowTier_inline1.value: 7.5		    # Effective Range per tier          | VANILLA = 8.0
-Items.HGMod3_Base_LowTier_inline2.value: 15.0		    # Weapon Sway Reduction             | VANILLA = 12.5
-Items.HGMod3_Base_LowTier_inline3.value: 7.5		    # Weapon Sway Reduction per tier    | VANILLA = 12.5

@@ -1,6 +1,7 @@
-module NoMorePounds.VendorMenu
+module NoMorePounds.Core.VendorMenu
 
-import NoMorePounds.ConversionUtils.FormatCarryCapacity
+import NoMorePounds.Conversion.PoundsToKilograms
+import NoMorePounds.Formatter.FormatCarryCapacity
 
 @wrapMethod(VendorHubMenuGameController)
 protected cb func OnPlayerWeightUpdated(value: Float) -> Bool {
@@ -8,6 +9,9 @@ protected cb func OnPlayerWeightUpdated(value: Float) -> Bool {
     let capacity: Float = GameInstance
         .GetStatsSystem(this.m_player.GetGame())
         .GetStatValue(Cast<StatsObjectID>(this.m_player.GetEntityID()), gamedataStatType.CarryCapacity);
-    inkTextRef.SetText(this.m_playerWeightValue, FormatCarryCapacity(this.m_player.m_curInventoryWeight, capacity));
+
+    let cur = PoundsToKilograms(this.m_player.m_curInventoryWeight);
+    let cap = PoundsToKilograms(capacity);
+    inkTextRef.SetText(this.m_playerWeightValue, FormatCarryCapacity(cur, cap));
     return res;
 }

@@ -1,7 +1,7 @@
 // Skill progression.
-module NoMorePounds.SkillRewards
+module NoMorePounds.Core.SkillRewards
 
-import NoMorePounds.ConversionUtils.PoundsToKilograms
+import NoMorePounds.Conversion.PoundsToKilograms
 
 @wrapMethod(PlayerDevelopmentDataManager)
 public func GetPassiveBonusDisplayData(proficiencyRecord: ref<Proficiency_Record>) -> array<ref<LevelRewardDisplayData>> {

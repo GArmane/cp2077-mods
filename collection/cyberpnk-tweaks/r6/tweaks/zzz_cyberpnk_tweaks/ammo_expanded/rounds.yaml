@@ -1,0 +1,1209 @@
+Ammo.Cal243Win:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_AP:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_HP:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_EMP:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_INC:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_CHEM:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_NL:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal243Win_HE:
+  sellPrice: [DPAE_Price.Cal243Win_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_AP:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_HP:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_EMP:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_INC:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_CHEM:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_NL:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal308Win_HE:
+  sellPrice: [DPAE_Price.Cal308Win_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_AP:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_HP:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_Snakeshot:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_Snakeshot, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_EMP:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_INC:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_CHEM:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_NL:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45Super_HE:
+  sellPrice: [DPAE_Price.Cal45Super_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_AP:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_HP:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_Snakeshot:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_Snakeshot, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_EMP:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_INC:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_CHEM:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_NL:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal45WinMag_HE:
+  sellPrice: [DPAE_Price.Cal45WinMag_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_AP:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_HP:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_Snakeshot:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_Snakeshot, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_EMP:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_INC:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_CHEM:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_NL:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal454Casull_HE:
+  sellPrice: [DPAE_Price.Cal454Casull_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_AP:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_HP:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_EMP:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_INC:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_CHEM:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_NL:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50AE_HE:
+  sellPrice: [DPAE_Price.Cal50AE_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_AP:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_HP:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_EMP:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_INC:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_CHEM:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_NL:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BeowulfOni_HE:
+  sellPrice: [DPAE_Price.Cal50BeowulfOni_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_AP:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_HP:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_EMP:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_INC:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_CHEM:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_NL:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal50BMG_HE:
+  sellPrice: [DPAE_Price.Cal50BMG_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal500Malour:
+  sellPrice: [DPAE_Price.Cal500Malour_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal500Malour_AP:
+  sellPrice: [DPAE_Price.Cal500Malour_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal500Malour_INC:
+  sellPrice: [DPAE_Price.Cal500Malour_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal500Malour_HE:
+  sellPrice: [DPAE_Price.Cal500Malour_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeBuck:
+  sellPrice: [DPAE_Price.Cal10GaugeBuck_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeBuck_Slug:
+  sellPrice: [DPAE_Price.Cal10GaugeBuck_Base, AmmoExpanded.Price_Slug, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeBuck_INC:
+  sellPrice: [DPAE_Price.Cal10GaugeBuck_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeBuck_HE:
+  sellPrice: [DPAE_Price.Cal10GaugeBuck_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeBuck_Dezerter_HE:
+  sellPrice: [DPAE_Price.Cal10GaugeBuck_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeFlech:
+  sellPrice: [DPAE_Price.Cal10GaugeFlech_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeFlech_EMP:
+  sellPrice: [DPAE_Price.Cal10GaugeFlech_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeFlech_INC:
+  sellPrice: [DPAE_Price.Cal10GaugeFlech_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10GaugeFlech_CHEM:
+  sellPrice: [DPAE_Price.Cal10GaugeFlech_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket_INC:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket_CHEM:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket_EMP:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket_HE:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x40Rocket_Divided_CHEM:
+  sellPrice: [DPAE_Price.Cal10x40Rocket_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_AP:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_HP:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_EMP:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_INC:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_CHEM:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_NL:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10mmAuto_HE:
+  sellPrice: [DPAE_Price.Cal10mmAuto_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x20TF:
+  sellPrice: [DPAE_Price.Cal10x20TF_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x20TF_EMP:
+  sellPrice: [DPAE_Price.Cal10x20TF_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x20TF_INC:
+  sellPrice: [DPAE_Price.Cal10x20TF_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal10x20TF_CHEM:
+  sellPrice: [DPAE_Price.Cal10x20TF_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12Gauge:
+  sellPrice: [DPAE_Price.Cal12Gauge_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12Gauge_Slug:
+  sellPrice: [DPAE_Price.Cal12Gauge_Base, AmmoExpanded.Price_Slug, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12Gauge_INC:
+  sellPrice: [DPAE_Price.Cal12Gauge_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12Gauge_HE:
+  sellPrice: [DPAE_Price.Cal12Gauge_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_AP:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_HP:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_Snakeshot:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_Snakeshot, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_INC:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_CHEM:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p3x41UdaR_HE:
+  sellPrice: [DPAE_Price.Cal12p3x41UdaR_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p7x70Rocket:
+  sellPrice: [DPAE_Price.Cal12p7x70Rocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p7x70Rocket_INC:
+  sellPrice: [DPAE_Price.Cal12p7x70Rocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p7x70Rocket_CHEM:
+  sellPrice: [DPAE_Price.Cal12p7x70Rocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p7x70Rocket_EMP:
+  sellPrice: [DPAE_Price.Cal12p7x70Rocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12p7x70Rocket_HE:
+  sellPrice: [DPAE_Price.Cal12p7x70Rocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket_INC:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket_CHEM:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket_EMP:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket_HE:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal12x45Rocket_Hercules_CHEM:
+  sellPrice: [DPAE_Price.Cal12x45Rocket_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x40TSlug:
+  sellPrice: [DPAE_Price.Cal14x40TSlug_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x40TSlug_EMP:
+  sellPrice: [DPAE_Price.Cal14x40TSlug_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x40TSlug_INC:
+  sellPrice: [DPAE_Price.Cal14x40TSlug_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x40TSlug_CHEM:
+  sellPrice: [DPAE_Price.Cal14x40TSlug_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x40TSlug_HE:
+  sellPrice: [DPAE_Price.Cal14x40TSlug_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal14x70TSlugHE:
+  sellPrice: [DPAE_Price.Cal14x70TSlugHE_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x55Rocket:
+  sellPrice: [DPAE_Price.Cal15x55Rocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x55Rocket_INC:
+  sellPrice: [DPAE_Price.Cal15x55Rocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x55Rocket_CHEM:
+  sellPrice: [DPAE_Price.Cal15x55Rocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x55Rocket_EMP:
+  sellPrice: [DPAE_Price.Cal15x55Rocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x55Rocket_HE:
+  sellPrice: [DPAE_Price.Cal15x55Rocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x80TSpike:
+  sellPrice: [DPAE_Price.Cal15x80TSpike_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x80TSpike_EMP:
+  sellPrice: [DPAE_Price.Cal15x80TSpike_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x80TSpike_INC:
+  sellPrice: [DPAE_Price.Cal15x80TSpike_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal15x80TSpike_CHEM:
+  sellPrice: [DPAE_Price.Cal15x80TSpike_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal18x70Rocket:
+  sellPrice: [DPAE_Price.Cal18x70Rocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal18x70Rocket_INC:
+  sellPrice: [DPAE_Price.Cal18x70Rocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal18x70Rocket_CHEM:
+  sellPrice: [DPAE_Price.Cal18x70Rocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal18x70Rocket_EMP:
+  sellPrice: [DPAE_Price.Cal18x70Rocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal18x70Rocket_HE:
+  sellPrice: [DPAE_Price.Cal18x70Rocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal20x102Vulcan:
+  sellPrice: [DPAE_Price.Cal20x102Vulcan_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal20x102Vulcan_INC:
+  sellPrice: [DPAE_Price.Cal20x102Vulcan_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal20x102Vulcan_CHEM:
+  sellPrice: [DPAE_Price.Cal20x102Vulcan_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal20x102Vulcan_EMP:
+  sellPrice: [DPAE_Price.Cal20x102Vulcan_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal20x102Vulcan_HE:
+  sellPrice: [DPAE_Price.Cal20x102Vulcan_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal22x126AC:
+  sellPrice: [DPAE_Price.Cal22x126AC_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal22x126AC_INC:
+  sellPrice: [DPAE_Price.Cal22x126AC_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal22x126AC_CHEM:
+  sellPrice: [DPAE_Price.Cal22x126AC_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal22x126AC_EMP:
+  sellPrice: [DPAE_Price.Cal22x126AC_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal22x126AC_HE:
+  sellPrice: [DPAE_Price.Cal22x126AC_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov_INC:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov_EMP:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov_CHEM:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov_HE:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal23x152Sov_Sparky_EMP:
+  sellPrice: [DPAE_Price.Cal23x152Sov_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal3x10FlechCluster:
+  sellPrice: [DPAE_Price.Cal3x10FlechCluster_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4Gauge:
+  sellPrice: [DPAE_Price.Cal4Gauge_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4Gauge_Slug:
+  sellPrice: [DPAE_Price.Cal4Gauge_Base, AmmoExpanded.Price_Slug, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4Gauge_INC:
+  sellPrice: [DPAE_Price.Cal4Gauge_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4Gauge_EMP:
+  sellPrice: [DPAE_Price.Cal4Gauge_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4Gauge_HE:
+  sellPrice: [DPAE_Price.Cal4Gauge_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4p7x10TF:
+  sellPrice: [DPAE_Price.Cal4p7x10TF_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4p7x10TF_EMP:
+  sellPrice: [DPAE_Price.Cal4p7x10TF_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4p7x10TF_INC:
+  sellPrice: [DPAE_Price.Cal4p7x10TF_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal4p7x10TF_CHEM:
+  sellPrice: [DPAE_Price.Cal4p7x10TF_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_AP:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_HP:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_EMP:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_INC:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_CHEM:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_NL:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p45CT_HE:
+  sellPrice: [DPAE_Price.Cal5p45CT_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_AP:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_HP:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_EMP:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_INC:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_CHEM:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_NL:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56x45NUSA_HE:
+  sellPrice: [DPAE_Price.Cal5p56x45NUSA_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_AP:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_HP:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_EMP:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_INC:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_CHEM:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_NL:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_HE:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p56CT_Psalm_HE:
+  sellPrice: [DPAE_Price.Cal5p56CT_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p7x28TF:
+  sellPrice: [DPAE_Price.Cal5p7x28TF_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p7x28TF_EMP:
+  sellPrice: [DPAE_Price.Cal5p7x28TF_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p7x28TF_INC:
+  sellPrice: [DPAE_Price.Cal5p7x28TF_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal5p7x28TF_CHEM:
+  sellPrice: [DPAE_Price.Cal5p7x28TF_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5x25Minirocket:
+  sellPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5x25Minirocket_EMP:
+  sellPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5x25Minirocket_INC:
+  sellPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5x25Minirocket_CHEM:
+  sellPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5x25Minirocket_HE:
+  sellPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_AP:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_HP:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_EMP:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_INC:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_CHEM:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_NL:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal6p5Arasaka_HE:
+  sellPrice: [DPAE_Price.Cal6p5Arasaka_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_AP:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_HP:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_EMP:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_INC:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_CHEM:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_NL:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal7p62x39Sov_HE:
+  sellPrice: [DPAE_Price.Cal7p62x39Sov_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30RailF:
+  sellPrice: [DPAE_Price.Cal8x30RailF_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30RailF_EMP:
+  sellPrice: [DPAE_Price.Cal8x30RailF_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30RailF_INC:
+  sellPrice: [DPAE_Price.Cal8x30RailF_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30RailF_CHEM:
+  sellPrice: [DPAE_Price.Cal8x30RailF_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30TShot:
+  sellPrice: [DPAE_Price.Cal8x30TShot_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30TShot_EMP:
+  sellPrice: [DPAE_Price.Cal8x30TShot_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30TShot_INC:
+  sellPrice: [DPAE_Price.Cal8x30TShot_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal8x30TShot_CHEM:
+  sellPrice: [DPAE_Price.Cal8x30TShot_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket_EMP:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket_INC:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket_CHEM:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket_HE:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9p5x35Minirocket_Yinglong_EMP:
+  sellPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, AmmoExpanded.Price_Signature, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_AP:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_AP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_HP:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_HP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_EMP:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_INC:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_CHEM:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_NL:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_NL, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x19_HE:
+  sellPrice: [DPAE_Price.Cal9x19_Base, AmmoExpanded.Price_HE, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x30TF:
+  sellPrice: [DPAE_Price.Cal9x30TF_Base, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x30TF_EMP:
+  sellPrice: [DPAE_Price.Cal9x30TF_Base, AmmoExpanded.Price_EMP, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x30TF_INC:
+  sellPrice: [DPAE_Price.Cal9x30TF_Base, AmmoExpanded.Price_INC, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble
+
+Ammo.Cal9x30TF_CHEM:
+  sellPrice: [DPAE_Price.Cal9x30TF_Base, AmmoExpanded.Price_CHEM, AmmoExpanded.Sell_Price]
+  objectActions:
+    - !remove ItemAction.Disassemble

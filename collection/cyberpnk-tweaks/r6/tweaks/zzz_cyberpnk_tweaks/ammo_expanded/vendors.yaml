@@ -1,0 +1,949 @@
+AmmoExpanded.StockQty_Tier1_Common:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Quantity
+  value: 1000
+
+AmmoExpanded.StockQty_Tier2_Uncommon:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Quantity
+  value: 500
+
+AmmoExpanded.StockQty_Tier3_Rare:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Quantity
+  value: 250
+
+AmmoExpanded.StockQty_Tier4_Epic:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Quantity
+  value: 150
+
+AmmoExpanded.StockQty_Tier5_Legendary:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Quantity
+  value: 50
+
+AmmoExpanded.Stock_Cal243Win:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal243Win_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal243Win_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal243Win_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal243Win_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal243Win_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal243Win_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal243Win_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal308Win:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal308Win_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal308Win_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal308Win_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal308Win_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal308Win_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal308Win_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal308Win_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal45Super:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal45Super_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45Super_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45Super_Snakeshot:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45Super_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45Super_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45Super_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45Super_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45Super_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal45WinMag:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal45WinMag_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45WinMag_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45WinMag_Snakeshot:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45WinMag_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45WinMag_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45WinMag_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal45WinMag_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal45WinMag_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal454Casull:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal454Casull_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal454Casull_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal454Casull_Snakeshot:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal454Casull_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal454Casull_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal454Casull_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal454Casull_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal454Casull_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal50AE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal50AE_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50AE_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50AE_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50AE_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50AE_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50AE_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50AE_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal50BeowulfOni:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal50BeowulfOni_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BeowulfOni_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BeowulfOni_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BeowulfOni_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BeowulfOni_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BeowulfOni_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BeowulfOni_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal50BMG:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal50BMG_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BMG_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BMG_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BMG_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BMG_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal50BMG_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal50BMG_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal10GaugeBuck:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal10GaugeBuck_Slug:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal10GaugeBuck_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10GaugeBuck_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal10GaugeFlech:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal10GaugeFlech_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10GaugeFlech_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10GaugeFlech_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x40Rocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal10x40Rocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x40Rocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x40Rocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x40Rocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal10mmAuto:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal10mmAuto_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal10mmAuto_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal10mmAuto_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10mmAuto_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10mmAuto_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10mmAuto_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal10mmAuto_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal10x20TF:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal10x20TF_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x20TF_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal10x20TF_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12Gauge:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal12Gauge_Slug:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal12Gauge_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12Gauge_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal12p3x41UdaR:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_Snakeshot:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12p3x41UdaR_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal12p7x70Rocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal12p7x70Rocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12p7x70Rocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12p7x70Rocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12p7x70Rocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal12x45Rocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal12x45Rocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12x45Rocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12x45Rocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal12x45Rocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal14x40TSlug:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal14x40TSlug_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal14x40TSlug_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal14x40TSlug_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal14x40TSlug_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal15x55Rocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal15x55Rocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal15x55Rocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal15x55Rocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal15x55Rocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal15x80TSpike:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal15x80TSpike_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal15x80TSpike_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal15x80TSpike_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal18x70Rocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal18x70Rocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal18x70Rocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal18x70Rocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal18x70Rocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal20x102Vulcan:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal20x102Vulcan_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal20x102Vulcan_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal20x102Vulcan_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal20x102Vulcan_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal22x126AC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal22x126AC_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal22x126AC_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal22x126AC_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal22x126AC_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal23x152Sov:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal23x152Sov_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal23x152Sov_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal23x152Sov_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal23x152Sov_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal4Gauge:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal4Gauge_Slug:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal4Gauge_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal4Gauge_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal4Gauge_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal4p7x10TF:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal4p7x10TF_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal4p7x10TF_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal4p7x10TF_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p45CT:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal5p45CT_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p45CT_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p45CT_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p45CT_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p45CT_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p45CT_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p45CT_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal5p56x45NUSA:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56x45NUSA_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal5p56CT:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal5p56CT_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56CT_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56CT_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56CT_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56CT_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p56CT_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal5p56CT_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal5p7x28TF:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal5p7x28TF_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p7x28TF_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal5p7x28TF_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5x25Minirocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal6p5x25Minirocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5x25Minirocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5x25Minirocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5x25Minirocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal6p5Arasaka:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal6p5Arasaka_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal6p5Arasaka_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal6p5Arasaka_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5Arasaka_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5Arasaka_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal6p5Arasaka_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal6p5Arasaka_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal7p62x39Sov:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal7p62x39Sov_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal7p62x39Sov_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal7p62x39Sov_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal7p62x39Sov_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal7p62x39Sov_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal7p62x39Sov_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal7p62x39Sov_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal8x30RailF:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal8x30RailF_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal8x30RailF_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal8x30RailF_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal8x30TShot:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal8x30TShot_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal8x30TShot_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal8x30TShot_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9p5x35Minirocket:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal9p5x35Minirocket_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9p5x35Minirocket_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9p5x35Minirocket_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9p5x35Minirocket_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal9x19:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal9x19_AP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal9x19_HP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal9x19_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9x19_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9x19_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9x19_NL:
+  quantity:
+    - AmmoExpanded.StockQty_Tier2_Uncommon
+
+AmmoExpanded.Stock_Cal9x19_HE:
+  quantity:
+    - AmmoExpanded.StockQty_Tier4_Epic
+
+AmmoExpanded.Stock_Cal9x30TF:
+  quantity:
+    - AmmoExpanded.StockQty_Tier1_Common
+
+AmmoExpanded.Stock_Cal9x30TF_EMP:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9x30TF_INC:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare
+
+AmmoExpanded.Stock_Cal9x30TF_CHEM:
+  quantity:
+    - AmmoExpanded.StockQty_Tier3_Rare

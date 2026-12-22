@@ -6,35 +6,35 @@ CyberPNK.Weights.Medication.Inhaler:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.4
+  value: 0.5
 
 # Medication: Injector
 CyberPNK.Weights.Medication.Injector:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.2
+  value: 0.5
 
 # Medication: Small Booster
 CyberPNK.Weights.Medication.SmallBooster:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.45
+  value: 1.0
 
 # Medication: Large Booster
 CyberPNK.Weights.Medication.LargeBooster:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 1.0
+  value: 2.0
 
 # Medication: Booster Kit
 CyberPNK.Weights.Medication.BoosterKit:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 1.2
+  value: 3.5
 
 # Alcohol: Small Bottle (450 ml)
 CyberPNK.Weights.Alcohol.SmallBottle:
@@ -48,63 +48,63 @@ CyberPNK.Weights.Alcohol.NormalBottle:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 1.65
+  value: 1.5
 
 # Alcohol: Can
 CyberPNK.Weights.Alcohol.Can:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.8
+  value: 1.0
 
 # Alcohol: Crate
 CyberPNK.Weights.Alcohol.Crate:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 2.2
+  value: 4
 
 # Drinks: Can
 CyberPNK.Weights.Drinks.Can:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.8
+  value: 1.0
 
 # Drinks: Bottle
 CyberPNK.Weights.Drinks.Bottle:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 1.6
+  value: 1.5
 
 # Drinks: Cup
 CyberPNK.Weights.Drinks.Cup:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.6
+  value: 0.5
 
 # Food: Small (snacks)
 CyberPNK.Weights.Food.Small:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.4
+  value: 0.5
 
 # Food: Medium (packaged food, sandwiches, etc.)
 CyberPNK.Weights.Food.Medium:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.8
+  value: 1.5
 
 # Food: Large (meals)
 CyberPNK.Weights.Food.Large:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 1.6
+  value: 2.5
 
 # MEDS
 # --- Inhaler ---

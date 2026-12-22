@@ -1,0 +1,16 @@
+{
+  "MaxValue_ReductionMultiplier": 3.0,
+  "MaxValue_DPSMultiplier": 10.0,
+  "ReductionMultiplier_PlayingOtherCharacter": 1.0,
+  "DPSMultiplier_PlayingOtherCharacter": 1.0,
+  "MissMultiplier_PlayingOtherCharacter": 0.0,
+  "ReductionMultiplier_ScriptedVehicle": 1.0,
+  "DPSMultiplier_ScriptedVehicle": 1.0,
+  "MissMultiplier_ScriptedVehicle": 50.0,
+  "ReductionMultiplier_InVehicle": 1.0,
+  "DPSMultiplier_InVehicle": 1.0,
+  "MissMultiplier_InVehicle": 0.0,
+  "ReductionMultiplier_InBike": 1.0,
+  "DPSMultiplier_InBike": 1.0,
+  "MissMultiplier_InBike": 0.0
+}

@@ -4,7 +4,7 @@
 # General
 CyberPNK.Weights.Grenade:
   $type: gamedataConstantStatModifier_Record
-  value: 0.6
+  value: 0.8
   modifierType: Additive
   statType: BaseStats.Weight
 

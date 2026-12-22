@@ -2,19 +2,19 @@ CyberPNK.Weights.Medication.InjuriesMedKit:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.5
+  value: 3.5
 
 CyberPNK.Weights.Medication.InjuriesPainBlockers:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.2
+  value: 0.5
 
 CyberPNK.Weights.Medication.InjuriesPainkiller:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.2
+  value: 0.5
 
 Injuries.MedKit:
   statModifiers:

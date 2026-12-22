@@ -27,112 +27,112 @@ CyberPNK.Weights.Muzzles.Silencer:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.4
+  value: 2.0
 
 # Muzzles: Handgun Muzzle Brakes
 CyberPNK.Weights.Muzzles.HandgunMuzzleBrake:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.2
+  value: 0.5
 
 # Muzzles: Shoulderarm Muzzle Brakes
 CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.3
+  value: 1.0
 
 # Modifications: General Weapon Mods
 CyberPNK.Weights.Modifications.General:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Ranged Weapon Mods
 CyberPNK.Weights.Modifications.Ranged:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Melee Weapon Mods
 CyberPNK.Weights.Modifications.Melee:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Power Weapon Mods
 CyberPNK.Weights.Modifications.Power:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Smart Weapon Mods
 CyberPNK.Weights.Modifications.Smart:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Tech Weapon Mods
 CyberPNK.Weights.Modifications.Tech:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Blade Weapon Mods
 CyberPNK.Weights.Modifications.Blade:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Blunt Weapon Mods
 CyberPNK.Weights.Modifications.Blunt:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Throwable Weapon Mods
 CyberPNK.Weights.Modifications.Throwable:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: AR / SMG / LMG Mods
 CyberPNK.Weights.Modifications.ARSMGLMG:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Pistol / Revolver Mods
 CyberPNK.Weights.Modifications.PistolRevolver:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Shotgun Mods
 CyberPNK.Weights.Modifications.Shotgun:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # Modifications: Sniper / Precision Rifle Mods
 CyberPNK.Weights.Modifications.SniperPrecision:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Weight
-  value: 0.1
+  value: 1.0
 
 # SCOPES
 # --- Scopes / Short Scopes ---

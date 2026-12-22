@@ -1,0 +1,29 @@
+CyberPNK.Weights.Medication.InjuriesMedKit:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+CyberPNK.Weights.Medication.InjuriesPainBlockers:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+CyberPNK.Weights.Medication.InjuriesPainkiller:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+Injuries.MedKit:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesMedKit
+
+Injuries.ConcussionPill:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesPainBlockers
+
+Injuries.Painkiller:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesPainkiller

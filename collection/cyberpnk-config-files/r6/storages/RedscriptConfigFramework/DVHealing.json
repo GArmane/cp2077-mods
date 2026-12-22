@@ -1,0 +1,14 @@
+{
+  "modON": true,
+  "healCooldownBaseSeconds": 30.0,
+  "healPotencyMultiplier": 1.0,
+  "disableOOCHealthRegen": false,
+  "oocRegenSpeedMult": 1.0,
+  "healDropChanceEnemyMult": 1.0,
+  "healDropChanceContainerMult": 1.0,
+  "healBasePrice": 50.0,
+  "bloodPumpChargeSystem": true,
+  "bloodPumpBaseRechargeMinutes": 30.0,
+  "bloodPumpTechReductionPct": 50.0,
+  "debugON": false
+}

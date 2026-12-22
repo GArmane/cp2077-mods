@@ -1,0 +1,10 @@
+# Sets the player's starting carry capacity to 50 lb, roughly 22.65 kg.
+# Vanilla base carry capacity is 200lb.
+CyberPNK.PlayerCarryCapacity.Modifier:
+  $type: ConstantStatModifier
+  statType: BaseStats.CarryCapacity
+  modifierType: Additive
+  value: -150
+
+Character.Player_Stat_Flags.statModifiers:
+  - !append CyberPNK.PlayerCarryCapacity.Modifier

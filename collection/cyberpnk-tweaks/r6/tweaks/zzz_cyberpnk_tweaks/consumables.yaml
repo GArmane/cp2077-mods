@@ -1,0 +1,709 @@
+# CONSUMABLES
+#
+# WEIGHTS
+# Medication: Inhaler
+CyberPNK.Weights.Medication.Inhaler:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.4
+
+# Medication: Injector
+CyberPNK.Weights.Medication.Injector:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+# Medication: Small Booster
+CyberPNK.Weights.Medication.SmallBooster:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.45
+
+# Medication: Large Booster
+CyberPNK.Weights.Medication.LargeBooster:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Medication: Booster Kit
+CyberPNK.Weights.Medication.BoosterKit:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.2
+
+# Alcohol: Small Bottle (450 ml)
+CyberPNK.Weights.Alcohol.SmallBottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Alcohol: Normal Bottle (750 ml)
+CyberPNK.Weights.Alcohol.NormalBottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.65
+
+# Alcohol: Can
+CyberPNK.Weights.Alcohol.Can:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.8
+
+# Alcohol: Crate
+CyberPNK.Weights.Alcohol.Crate:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.2
+
+# Drinks: Can
+CyberPNK.Weights.Drinks.Can:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.8
+
+# Drinks: Bottle
+CyberPNK.Weights.Drinks.Bottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.6
+
+# Drinks: Cup
+CyberPNK.Weights.Drinks.Cup:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.6
+
+# Food: Small (snacks)
+CyberPNK.Weights.Food.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.4
+
+# Food: Medium (packaged food, sandwiches, etc.)
+CyberPNK.Weights.Food.Medium:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.8
+
+# Food: Large (meals)
+CyberPNK.Weights.Food.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.6
+
+# MEDS
+# --- Inhaler ---
+Items.FirstAidWhiffV0:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVCommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVUncommon:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffV1:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffV2:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.FirstAidWhiffVLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.BlackLaceV0:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+Items.BlackLaceV1:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Inhaler
+
+# --- Injector ---
+Items.BonesMcCoy70V0:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VCommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VUncommon:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70V1:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70V2:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+Items.BonesMcCoy70VLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.Injector
+
+# --- Boosters ---
+Items.HealthBooster:   # Health Booster
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.BoosterKit
+Items.StaminaBooster:   # Stamina Booster
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.LargeBooster
+Items.MemoryBooster:   # RAM Jolt
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.LargeBooster
+Items.OxyBooster:   # Oxy Booster
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.LargeBooster
+Items.CarryCapacityBooster:   # Capacity Booster
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.LargeBooster
+Items.Blackmarket_CarryCapacityBooster:   # Ol' Donkey
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.SmallBooster
+Items.Blackmarket_HealthBooster:   # AssKick
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.SmallBooster
+Items.Blackmarket_MemoryBooster:   # RAM Nugs
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.SmallBooster
+Items.Blackmarket_StaminaBooster:   # Jellytricity
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.SmallBooster
+
+# ALCOHOL
+# --- Alcohol / Small Bottle  (450 ml) ---
+Items.TopQualityAlcohol8:   # The Johnny Silverhand (cocktail)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.SmallBottle
+Items.TopQualityAlcohol9:   # The Jackie Welles (cocktail)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.SmallBottle
+Items.TopQualityAlcohol10:   # The David Martinez (cocktail)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.SmallBottle
+
+# --- Alcohol / Normal Bottle (750 ml) ---
+Items.LowQualityAlcohol6:   # Bumelant (cheap spirit)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.LowQualityAlcohol7:   # Chirrisco (cheap spirit)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol1:   # Pingo Palido
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol2:   # O'Dickin Whiskey (whiskey)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol3:   # Bolshevik Vodka (vodka)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol4:   # Conine (cognac)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol5:   # Joe Tiel's Okie Hooch (hooch)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol6:   # Papa Garcin (rum)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.MediumQualityAlcohol7:   # Blue Grass (whiskey)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol1:   # Donaghy's (whiskey)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol2:   # Centzon Totochtin (tequila)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol3:   # Randver (premium beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol4:   # Ab-synth (absinthe)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol5:   # Champaradise (champagne)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.GoodQualityAlcohol6:   # La Perle des Alpes (wine)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol1:   # Calavera (tequila)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol2:   # Chateau Delen 2012 (wine)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol3:   # Armagnac Massy (brandy)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol4:   # Sake Utagawa (sake)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol5:   # Baalbek Arak (arak)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol6:   # ROMVLVS GIN (gin)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.TopQualityAlcohol7:   # Paul Night (champagne?)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+Items.KerryAlcohol1:   # Centzon Totochtin Indigo (tequila)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.NormalBottle
+
+# --- Alcohol / Can ---
+Items.LowQualityAlcohol1:   # Abydos Classic (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+Items.LowQualityAlcohol2:   # Abydos King Size (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+Items.LowQualityAlcohol3:   # Broseph Ale (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+Items.LowQualityAlcohol4:   # Broseph Lager (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+Items.LowQualityAlcohol5:   # 21st Stout (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+Items.NomadsAlcohol2:   # Trailerbrew Beer (beer)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Can
+
+# --- Alcohol / Crate ---
+Items.LowQualityAlcohol8:   # Pitorro (cheap spirit)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Crate
+Items.LowQualityAlcohol9:   # Tequila Especial (cheap spirit)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Crate
+Items.NomadsAlcohol1:   # Moonshine (moonshine)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Alcohol.Crate
+
+# DRINKS
+# --- Drinks / Can    ---
+Items.LowQualityDrink4:   # Spunky Monkey
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink5:   # Spunky Monkey Mint
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink6:   # Cirrus Cola Classic
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink7:   # Cirrus Cola Corn and Lemon
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink8:   # Cirrus Cola Blood Breeze
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink9:   # NiCola Blue
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.LowQualityDrink10:   # NiCola
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink1:   # NiCola Fire
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink2:   # NiCola Sakura
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink5:   # Naranjita Classic
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink6:   # Naranjita Zero
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink10:   # Soulhiker
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.GoodQualityDrink11:   # Tomato "Juice"
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.NetrunnerFood1:   # Bzzzzt! Energy Drink
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink3:   # Real Water (Still)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink4:   # Real Water (Sparkling)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink7:   # ChroManticore
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink8:   # Tiancha Kumquat
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink9:   # Tiancha Pomelo
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink12:   # Tiancha Pomegranate
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.MediumQualityDrink13:   # Tiancha
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.GoodQualityDrink2:   # ChroManticore Lime
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.GoodQualityDrink3:   # Vita-Mine
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.GoodQualityDrink4:   # ChroManticore Carnival
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+Items.JudyDrink1:   # ChroManticore Ultraviolet
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Can
+#
+# --- Drinks / Bottle ---
+Items.GoodQualityDrink1:   # Sain Ruisseau
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.GoodQualityDrink8:   # Vatnajokull (Still)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.GoodQualityDrink9:   # Vatnajokull (Sparkling)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.GoodQualityDrink10:   # Water
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.NomadsDrink1:   # Filtered Rainwater
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.LowQualityDrink12:   # Coffee with Syn-Milk
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+Items.LowQualityDrink13:   # Latte
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Bottle
+
+# --- Drinks / Cup    ---
+Items.NomadsDrink2:   # Cactus Juice
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.LowQualityDrink1:   # Matapang Coffee
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.LowQualityDrink2:   # Matapang Decaf
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.LowQualityDrink11:   # Coffee
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.MediumQualityDrink11:   # Oolong Tea
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.MediumQualityDrink14:   # Soop
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.GoodQualityDrink5:   # Te Matcha
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.GoodQualityDrink6:   # Te Sencha
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.GoodQualityDrink7:   # Te Oolong
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.RiverDrink1:   # Kopi Kadal Coffee
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+Items.CarFood1:   # Hot Roddy's Road-Ready Coffee (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Drinks.Cup
+
+# FOOD
+# --- Food / Small (snacks)         ---
+Items.LowQualityFood7:   # Orgiatic Omniflave
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood12:   # Holobites Grape Pie
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood13:   # Holobites Mint Pie
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood14:   # Holobites Peach Pie
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood15:   # Orgiatic Salsa Agave
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood16:   # Orgiatic Vinegar Chili
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood5:   # Moonchies
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood17:   # Moonchies Andromeda
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood18:   # Moonchies Pulsar
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood19:   # Moonchies Sour Planet
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood9:   # Sojasil Dynamite
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood24:   # Sojasil Eruption
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood25:   # Sojasil Molotov Cocktail
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood26:   # Sojasil Nitroglycerin
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood27:   # Sojasil Radioactive
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood28:   # Sojasil Second Impact
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood6:   # Mr. Whitey
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood11:   # Mr. Whitey Mint
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood14:   # Mr. Whitey Crystal
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood15:   # Mr. Whitey Spiced
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood8:   # Pop-Turd
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood20:   # Leelou Beans Lagoon
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood21:   # Leelou Beans Meyer Lemon
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood22:   # Leelou Beans Plantain
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityFood23:   # Leelou Beans Tropical
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood8:   # Yikes! Tofu Bar
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood17:   # Shwabshwab Grape
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood18:   # Shwabshwab Ketchup
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood19:   # Shwabshwab Blue
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood1:   # SynthSnack
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood1:   # RealFruit
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood3:   # Dark Chocolate
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood4:   # "Milk" Chocccolate
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.NomadsFood1:   # Soy Paste
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.NomadsFood2:   # Dried Meat
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood5:   # Meat Delight
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.MediumQualityFood6:   # Veggie Delight
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.LowQualityDrink3:   # Dairing Dairy "Milkshake"
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.CombatFood1:   # Devildick Pepper Chips (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.CombatFood2:   # Creatine-Loaded Protein Log (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.CombatFood3:   # Dolphin Jerky (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood10:   # Locust Pepperoni Pizza
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood11:   # Artichoke 'n' Avocado Pizza
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.GoodQualityFood12:   # Tofu'd Tuna and Pineapple Pizza
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.JudyFood1:   # Ham and Mushroom Pizza
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+#
+# --- Food / Medium (packaged food) ---
+Items.MediumQualityFood3:   # Slaughterhouse Jerky
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.MediumQualityFood20:   # Slaughterhouse Veggie
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.MediumQualityFood7:   # Slaughterhouse Prime
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.MediumQualityFood9:   # Ave Saitan
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.MediumQualityFood16:   # Taco
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.LowQualityFood1:   # EEZYBEEF
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.LowQualityFood3:   # Hawt Dawg
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.HawtDawgClassic:   # Hawt Dawg Classic
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.HawtDawgCheese:   # Cheese HawtDawg
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.HawtDawgChilli:   # Chilli HawtDawg
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.HawtDawgKabanos:   # Premium HawtDawg
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.sq026_judy_sandwich:   # Ham and cheese sandwich
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.LowQualityFood11:   # Cat Food
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.RiverFood1:   # Sweets for Sweetie Cupcake
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.MediumQualityFood2:   # RaMMMMen
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.GoodQualityFood13:   # Loaded Tamale
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.NetrunnerFood2:   # Phish & Chips (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.StealthFood1:   # Exotic flora and fungi mystery bag (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+#
+# --- Food / Large (meals)          ---
+Items.HealthFood2:   # Militech MRE (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood5:   # Norimaki
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood6:   # Nigiri
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood7:   # Pierre's Croissants
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood8:   # Got Escargot?
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.LowQualityFood10:   # Wontons
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.MediumQualityFood10:   # Jambalaya
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.HealthFood1:   # Comrade Kolya's Premium Black Caviar (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood9:   # Gojilla
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.MediumQualityFood4:   # Burrito XXL
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.MediumQualityFood12:   # Burrito XXL Rosado
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.MediumQualityFood13:   # Burrito XXL Turquesa
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.GoodQualityFood2:   # Tajine!
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.PanamFood1:   # Galician Pierogi
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+Items.HealthFood3:   # Hefty Chef Fettuccine Alfredo XXL (Phantom Liberty, illegal)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Large
+#
+# --- Food / Permanent (meals)          ---
+Items.PermanentHealthFood:   # Prototype Pseudoembryonic Cell Builder (Phantom Liberty, permanent)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Medium
+Items.PermanentMemoryRegenFood:   # Dendritic Protoplasma Supplier (Phantom Liberty, permanent)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small
+Items.PermanentStaminaRegenFood:   # Military-Grade Lactic Acid Recyclers (Phantom Liberty, permanent)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Food.Small

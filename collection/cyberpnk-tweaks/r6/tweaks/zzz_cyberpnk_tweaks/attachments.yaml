@@ -1,0 +1,799 @@
+# ATTACHMENTS
+#
+# Weights
+# Scopes: Short Scopes
+CyberPNK.Weights.Scopes.Short:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Scopes: Long Scopes
+CyberPNK.Weights.Scopes.Long:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Scopes: Sniper Rifle Scopes
+CyberPNK.Weights.Scopes.Sniper:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.5
+
+# Muzzles: Silencers
+CyberPNK.Weights.Muzzles.Silencer:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.4
+
+# Muzzles: Handgun Muzzle Brakes
+CyberPNK.Weights.Muzzles.HandgunMuzzleBrake:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+# Muzzles: Shoulderarm Muzzle Brakes
+CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.3
+
+# Modifications: General Weapon Mods
+CyberPNK.Weights.Modifications.General:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Ranged Weapon Mods
+CyberPNK.Weights.Modifications.Ranged:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Melee Weapon Mods
+CyberPNK.Weights.Modifications.Melee:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Power Weapon Mods
+CyberPNK.Weights.Modifications.Power:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Smart Weapon Mods
+CyberPNK.Weights.Modifications.Smart:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Tech Weapon Mods
+CyberPNK.Weights.Modifications.Tech:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Blade Weapon Mods
+CyberPNK.Weights.Modifications.Blade:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Blunt Weapon Mods
+CyberPNK.Weights.Modifications.Blunt:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Throwable Weapon Mods
+CyberPNK.Weights.Modifications.Throwable:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: AR / SMG / LMG Mods
+CyberPNK.Weights.Modifications.ARSMGLMG:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Pistol / Revolver Mods
+CyberPNK.Weights.Modifications.PistolRevolver:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Shotgun Mods
+CyberPNK.Weights.Modifications.Shotgun:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Modifications: Sniper / Precision Rifle Mods
+CyberPNK.Weights.Modifications.SniperPrecision:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# SCOPES
+# --- Scopes / Short Scopes ---
+Items.w_att_scope_short_01:   # OS-1 GimletEye
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_02:   # Hyakume
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_03:   # Add-Vantage
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_04:   # CQO Kanone MINI Mk.72
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_05:   # Type 2067
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_06:   # Handyman
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_06_legendary:   # Handyman (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_07:   # Kanetsugu
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+Items.w_att_scope_short_07_legendary:   # Kanetsugu (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Short
+
+# --- Scopes / Long Scopes ---
+Items.w_att_scope_long_01:   # Mk.2x Grandstand
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_02:   # E255 Percipient
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_03:   # ClearVue Mk.8
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_04:   # SO-21 Saika
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_05:   # Jue
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_05_legendary:   # Jue (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+Items.w_att_scope_long_06:   # Kairo SA-1
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Long
+
+# --- Scopes / Sniper Rifle Scopes ---
+Items.w_att_scope_sniper_01:   # HPO Kanone MAX Mk.77
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+Items.w_att_scope_sniper_01_legendary:   # HPO Kanone MAX Mk.77 (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+Items.w_att_scope_sniper_02:   # E305 Prospecta
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+Items.w_att_scope_sniper_02_legendary:   # E305 Prospecta (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+Items.w_att_scope_sniper_03:   # Gaki
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+Items.w_att_scope_sniper_03_legendary:   # Gaki (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Scopes.Sniper
+
+# MUZZLES
+# --- Muzzles / Silencers ---
+Items.w_silencer_01:   # CS-1 Taipan
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.Silencer
+Items.w_silencer_02:   # XC-10 Strix
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.Silencer
+Items.w_silencer_03:   # XC-10 Cetus
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.Silencer
+Items.w_silencer_03_legendary:   # XC-10 Cetus (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.Silencer
+Items.w_silencer_04:   # TSX Tocororo
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.Silencer
+
+# --- Muzzles / Handgun Muzzle Brakes ---
+Items.w_muzzle_brake_07:   # RC-7 Yokai
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.HandgunMuzzleBrake
+Items.w_muzzle_brake_08:   # RC-7 Kutrub
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.HandgunMuzzleBrake
+Items.w_muzzle_brake_09:   # RC-7 Dybbuk
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.HandgunMuzzleBrake
+Items.w_muzzle_brake_10:   # RC-7 Babaroga
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.HandgunMuzzleBrake
+Items.w_muzzle_brake_11:   # RC-7 Liger
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.HandgunMuzzleBrake
+
+# --- Muzzles / Shoulderarm Muzzle Brakes ---
+Items.w_muzzle_brake_01:   # RC-7 Strigoi
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_01_legendary:   # RC-7 Strigoi (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_02:   # RC-7 Zaar
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_03:   # RC-7 Varkolak
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_03_legendary:   # RC-7 Varkolak (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_05:   # RC-7 Aswang
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+Items.w_muzzle_brake_06:   # RC-7 Ifrit
+  statModifiers:
+    - !append-once CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake
+
+# --- Modifications / General Weapon Mods ---
+Items.GenericMod1_Common:   # Pax (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.General
+Items.GenericMod1_Uncommon:   # Pax (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.General
+Items.GenericMod1_Rare:   # Pax (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.General
+Items.GenericMod1_Epic:   # Pax (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.General
+Items.GenericMod1_Legendary:   # Pax (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.General
+
+# --- Modifications / Ranged Weapon Mods ---
+Items.RangedMod1_Epic:   # Better Half (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod1_Legendary:   # Better Half (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod2_Common:   # Shuffler (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod2_Uncommon:   # Shuffler (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod2_Rare:   # Shuffler (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod2_Epic:   # Shuffler (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod2_Legendary:   # Shuffler (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod3_Common:   # Equalizer (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod3_Uncommon:   # Equalizer (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod3_Rare:   # Equalizer (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod3_Epic:   # Equalizer (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+Items.RangedMod3_Legendary:   # Equalizer (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Ranged
+
+# --- Modifications / Melee Weapon Mods ---
+Items.ChimeraMeleeMod:   # Severance (Iconic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod1_Common:   # Airstrike (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod1_Uncommon:   # Airstrike (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod1_Rare:   # Airstrike (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod1_Epic:   # Airstrike (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod1_Legendary:   # Airstrike (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod2_Common:   # Cyclone (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod2_Uncommon:   # Cyclone (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod2_Rare:   # Cyclone (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod2_Epic:   # Cyclone (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod2_Legendary:   # Cyclone (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod3_Common:   # Silencio (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod3_Uncommon:   # Silencio (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod3_Rare:   # Silencio (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod3_Epic:   # Silencio (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+Items.MeleeMod3_Legendary:   # Silencio (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Melee
+
+# --- Modifications / Power Weapon Mods ---
+Items.ChimeraPowerMod:   # Firecracker (Iconic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod1_Common:   # Pyro (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod1_Uncommon:   # Pyro (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod1_Rare:   # Pyro (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod1_Epic:   # Pyro (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod1_Legendary:   # Pyro (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod2_Uncommon:   # Swiss Cheese (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod2_Rare:   # Swiss Cheese (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod2_Epic:   # Swiss Cheese (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod2_Legendary:   # Swiss Cheese (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod3_Common:   # Critochet (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod3_Uncommon:   # Critochet (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod3_Rare:   # Critochet (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod3_Epic:   # Critochet (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+Items.PowerMod3_Legendary:   # Critochet (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Power
+
+# --- Modifications / Smart Weapon Mods ---
+Items.ChimeraSmartMod:   # Hackatomy (Iconic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod1_Epic:   # Headhopper (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod1_Legendary:   # Headhopper (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod2_Common:   # Gambiteer (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod2_Uncommon:   # Gambiteer (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod2_Rare:   # Gambiteer (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod2_Epic:   # Gambiteer (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod2_Legendary:   # Gambiteer (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod3_Common:   # Panorama (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod3_Uncommon:   # Panorama (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod3_Rare:   # Panorama (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod3_Epic:   # Panorama (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+Items.SmartMod3_Legendary:   # Panorama (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Smart
+
+# --- Modifications / Tech Weapon Mods ---
+Items.ChimeraTechMod:   # Wallpuncher (Iconic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod1_Common:   # Spinetickler (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod1_Uncommon:   # Spinetickler (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod1_Rare:   # Spinetickler (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod1_Epic:   # Spinetickler (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod1_Legendary:   # Spinetickler (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod2_Common:   # C-Thru (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod2_Uncommon:   # C-Thru (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod2_Rare:   # C-Thru (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod2_Epic:   # C-Thru (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod2_Legendary:   # C-Thru (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod3_Common:   # Supercharger (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod3_Uncommon:   # Supercharger (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod3_Rare:   # Supercharger (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod3_Epic:   # Supercharger (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+Items.TechMod3_Legendary:   # Supercharger (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Tech
+
+# --- Modifications / Blade Weapon Mods ---
+Items.BladeMod1_Common:   # Bleedout (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod1_Uncommon:   # Bleedout (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod1_Rare:   # Bleedout (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod1_Epic:   # Bleedout (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod1_Legendary:   # Bleedout (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod2_Legendary:   # Slice 'Em Up (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod3_Common:   # Haemocide (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod3_Uncommon:   # Haemocide (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod3_Rare:   # Haemocide (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod3_Epic:   # Haemocide (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+Items.BladeMod3_Legendary:   # Haemocide (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blade
+
+# --- Modifications / Blunt Weapon Mods ---
+Items.BluntMod1_Common:   # K.O. (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod1_Uncommon:   # K.O. (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod1_Rare:   # K.O. (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod1_Epic:   # K.O. (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod1_Legendary:   # K.O. (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod2_Common:   # Bloodbruiser (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod2_Uncommon:   # Bloodbruiser (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod2_Rare:   # Bloodbruiser (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod2_Epic:   # Bloodbruiser (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod2_Legendary:   # Bloodbruiser (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod3_Epic:   # Barbarian (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+Items.BluntMod3_Legendary:   # Barbarian (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Blunt
+
+# --- Modifications / Throwable Weapon Mods ---
+Items.ThrowMod1_Common:   # Boomerang (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod1_Uncommon:   # Boomerang (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod1_Rare:   # Boomerang (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod1_Epic:   # Boomerang (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod1_Legendary:   # Boomerang (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod2_Rare:   # Zero-G (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod2_Epic:   # Zero-G (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod2_Legendary:   # Zero-G (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod3_Common:   # Javelin (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod3_Uncommon:   # Javelin (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod3_Rare:   # Javelin (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod3_Epic:   # Javelin (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+Items.ThrowMod3_Legendary:   # Javelin (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Throwable
+
+# --- Modifications / AR / SMG / LMG Mods ---
+Items.ARSMGLMGMod1_Common:   # Big Mag (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod1_Uncommon:   # Big Mag (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod1_Rare:   # Big Mag (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod1_Epic:   # Big Mag (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod1_Legendary:   # Big Mag (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod2_Common:   # Ready Steady (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod2_Uncommon:   # Ready Steady (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod2_Rare:   # Ready Steady (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod2_Epic:   # Ready Steady (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod2_Legendary:   # Ready Steady (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod3_Common:   # Focus Fire (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod3_Uncommon:   # Focus Fire (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod3_Rare:   # Focus Fire (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod3_Epic:   # Focus Fire (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+Items.ARSMGLMGMod3_Legendary:   # Focus Fire (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.ARSMGLMG
+
+# --- Modifications / Pistol / Revolver Mods ---
+Items.HGMod1_Common:   # Pinpoint (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod1_Uncommon:   # Pinpoint (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod1_Rare:   # Pinpoint (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod1_Epic:   # Pinpoint (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod1_Legendary:   # Pinpoint (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod2_Common:   # Zenith (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod2_Uncommon:   # Zenith (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod2_Rare:   # Zenith (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod2_Epic:   # Zenith (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod2_Legendary:   # Zenith (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod3_Common:   # Parallax (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod3_Uncommon:   # Parallax (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod3_Rare:   # Parallax (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod3_Epic:   # Parallax (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+Items.HGMod3_Legendary:   # Parallax (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.PistolRevolver
+
+# --- Modifications / Shotgun Mods ---
+Items.ShotgunMod1_Common:   # Vivisector (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod1_Uncommon:   # Vivisector (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod1_Rare:   # Vivisector (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod1_Epic:   # Vivisector (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod1_Legendary:   # Vivisector (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod2_Legendary:   # Kneel! (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod3_Common:   # Condenser (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod3_Uncommon:   # Condenser (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod3_Rare:   # Condenser (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod3_Epic:   # Condenser (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+Items.ShotgunMod3_Legendary:   # Condenser (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.Shotgun
+
+# --- Modifications / Sniper / Precision Rifle Mods ---
+Items.PRSRMod1_Common:   # Stabilizer (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod1_Uncommon:   # Stabilizer (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod1_Rare:   # Stabilizer (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod1_Epic:   # Stabilizer (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod1_Legendary:   # Stabilizer (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod2_Common:   # Headtoll (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod2_Uncommon:   # Headtoll (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod2_Rare:   # Headtoll (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod2_Epic:   # Headtoll (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod2_Legendary:   # Headtoll (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod3_Common:   # Fleetshot (Common)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod3_Uncommon:   # Fleetshot (Uncommon)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod3_Rare:   # Fleetshot (Rare)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod3_Epic:   # Fleetshot (Epic)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision
+Items.PRSRMod3_Legendary:   # Fleetshot (Legendary)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Modifications.SniperPrecision

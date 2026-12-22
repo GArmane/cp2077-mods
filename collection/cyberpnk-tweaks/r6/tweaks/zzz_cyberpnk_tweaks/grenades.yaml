@@ -1,0 +1,190 @@
+# GRENADES
+#
+# WEIGHTS
+# General
+CyberPNK.Weights.Grenade:
+  $type: gamedataConstantStatModifier_Record
+  value: 0.6
+  modifierType: Additive
+  statType: BaseStats.Weight
+
+# Grenade Ozob
+Items.GrenadeOzobsNose:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Cutting
+Items.GrenadeCuttingRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.CuttingGrenadeLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade EMP
+Items.GrenadeEMPRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPCommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPUncommon:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPHoming:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeEMPLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Frag
+Items.GrenadeFragRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragCommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragUncommon:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragSticky:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFragLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Recon
+Items.GrenadeReconRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconRare:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenaceReconRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconSticky:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeReconLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Flash
+Items.GrenadeFlashRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashCommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashUncommon:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashHoming:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeFlashLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Smoke
+Items.GrenadeSmokeRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeUncommonPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeRare:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeEpic:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeSmokeLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+
+# Grenade Biohazard
+Items.GrenadeBiohazardRegular:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeBiohazardRarePlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeBiohazardHoming:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeBiohazardEpicPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeBiohazardLegendary:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade
+Items.GrenadeBiohazardLegendaryPlus:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Grenade

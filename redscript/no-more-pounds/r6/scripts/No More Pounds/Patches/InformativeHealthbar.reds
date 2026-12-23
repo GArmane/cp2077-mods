@@ -22,7 +22,7 @@ private func UpdateCarryWeightVanilla(t: Int32) -> Void {
     let blackboardStats = GameInstance
         .GetBlackboardSystem(player.GetGame())
         .Get(GetAllBlackboardDefs().UI_PlayerStats);
-    if !IsDefined(blackboardStats) && !IsDefined(this.m_weightText) && !IsDefined(this.m_weightIcon) { return; }
+    if !IsDefined(blackboardStats) || !IsDefined(this.m_weightText) || !IsDefined(this.m_weightIcon) { return; }
 
     let maxWeight: Int32 = blackboardStats.GetInt(GetAllBlackboardDefs().UI_PlayerStats.weightMax);
     if  maxWeight <= 0 { return; }

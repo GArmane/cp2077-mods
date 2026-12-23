@@ -1,7 +1,7 @@
 module NoMorePounds.Conversion
 
 // Conversion factor: 1 HP = 0.7457 kW
-public func HP_TO_KW_FACTOR() -> Float = 0.74;
+public func HP_TO_KW_FACTOR() -> Float = 0.7457;
 // Conversion factor: 1 lb = 0.45359237 kg
 public func LB_TO_KG_FACTOR() -> Float = 0.45;
 

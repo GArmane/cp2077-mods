@@ -53,6 +53,7 @@ private func UpdateCarryWeightVanilla(t: Int32) -> Void {
     }
 }
 
+@if(ModuleExists("InformativeHealthbar"))
 @if(ModuleExists("FACCarryCapacity"))
 @replaceMethod(healthbarWidgetGameController)
 private func UpdateCarryWeightWidget(t: Int32) {

@@ -6,7 +6,8 @@ import NoMorePounds.Formatter.FormatToKilograms
 @wrapMethod(CyberdeckTooltip)
 protected func UpdateWeight(weight: Float) -> Void {
     wrappedMethod(weight);
-    inkTextRef.SetText(this.m_itemWeightText, FormatToKilograms(weight));
+    let kgs = PoundsToKilograms(weight);
+    inkTextRef.SetText(this.m_itemWeightText, FormatToKilograms(kgs));
 }
 
 @wrapMethod(ItemTooltipController)

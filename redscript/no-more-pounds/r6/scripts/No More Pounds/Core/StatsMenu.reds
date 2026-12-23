@@ -8,7 +8,6 @@ import NoMorePounds.Formatter.FormatToKilograms
 public func Setup(stat: script_ref<StatViewData>) -> Void {
     wrappedMethod(stat);
 
-
     if Equals(Deref(stat).type, gamedataStatType.CarryCapacity) {
         let kgs = PoundsToKilograms(Deref(stat).valueF);
         inkTextRef.SetText(this.m_StatValueRef, FormatToKilograms(kgs));

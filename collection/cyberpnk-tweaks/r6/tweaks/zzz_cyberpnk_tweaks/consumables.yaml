@@ -1,4 +1,4 @@
-# CONSUMABLES
+# === CONSUMABLES ===
 #
 # WEIGHTS
 # Medication: Inhaler
@@ -107,7 +107,7 @@ CyberPNK.Weights.Food.Large:
   value: 2.5
 
 # MEDS
-# --- Inhaler ---
+# === Inhaler ===
 Items.FirstAidWhiffV0:
   statModifiers:
     - !append-once CyberPNK.Weights.Medication.Inhaler
@@ -145,7 +145,7 @@ Items.BlackLaceV1:
   statModifiers:
     - !append-once CyberPNK.Weights.Medication.Inhaler
 
-# --- Injector ---
+# === Injector ===
 Items.BonesMcCoy70V0:
   statModifiers:
     - !append-once CyberPNK.Weights.Medication.Injector
@@ -177,7 +177,7 @@ Items.BonesMcCoy70VLegendaryPlus:
   statModifiers:
     - !append-once CyberPNK.Weights.Medication.Injector
 
-# --- Boosters ---
+# === Boosters ===
 Items.HealthBooster:   # Health Booster
   statModifiers:
     - !append-once CyberPNK.Weights.Medication.BoosterKit
@@ -207,7 +207,7 @@ Items.Blackmarket_StaminaBooster:   # Jellytricity
     - !append-once CyberPNK.Weights.Medication.SmallBooster
 
 # ALCOHOL
-# --- Alcohol / Small Bottle  (450 ml) ---
+# === Alcohol / Small Bottle  (450 ml) ===
 Items.TopQualityAlcohol8:   # The Johnny Silverhand (cocktail)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.SmallBottle
@@ -218,7 +218,7 @@ Items.TopQualityAlcohol10:   # The David Martinez (cocktail)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.SmallBottle
 
-# --- Alcohol / Normal Bottle (750 ml) ---
+# === Alcohol / Normal Bottle (750 ml) ===
 Items.LowQualityAlcohol6:   # Bumelant (cheap spirit)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.NormalBottle
@@ -289,7 +289,7 @@ Items.KerryAlcohol1:   # Centzon Totochtin Indigo (tequila)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.NormalBottle
 
-# --- Alcohol / Can ---
+# === Alcohol / Can ===
 Items.LowQualityAlcohol1:   # Abydos Classic (beer)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.Can
@@ -309,7 +309,7 @@ Items.NomadsAlcohol2:   # Trailerbrew Beer (beer)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.Can
 
-# --- Alcohol / Crate ---
+# === Alcohol / Crate ===
 Items.LowQualityAlcohol8:   # Pitorro (cheap spirit)
   statModifiers:
     - !append-once CyberPNK.Weights.Alcohol.Crate
@@ -321,7 +321,7 @@ Items.NomadsAlcohol1:   # Moonshine (moonshine)
     - !append-once CyberPNK.Weights.Alcohol.Crate
 
 # DRINKS
-# --- Drinks / Can    ---
+# === Drinks / Can    ===
 Items.LowQualityDrink4:   # Spunky Monkey
   statModifiers:
     - !append-once CyberPNK.Weights.Drinks.Can
@@ -397,8 +397,8 @@ Items.GoodQualityDrink4:   # ChroManticore Carnival
 Items.JudyDrink1:   # ChroManticore Ultraviolet
   statModifiers:
     - !append-once CyberPNK.Weights.Drinks.Can
-#
-# --- Drinks / Bottle ---
+
+# === Drinks / Bottle ===
 Items.GoodQualityDrink1:   # Sain Ruisseau
   statModifiers:
     - !append-once CyberPNK.Weights.Drinks.Bottle
@@ -421,7 +421,7 @@ Items.LowQualityDrink13:   # Latte
   statModifiers:
     - !append-once CyberPNK.Weights.Drinks.Bottle
 
-# --- Drinks / Cup    ---
+# === Drinks / Cup    ===
 Items.NomadsDrink2:   # Cactus Juice
   statModifiers:
     - !append-once CyberPNK.Weights.Drinks.Cup
@@ -457,7 +457,7 @@ Items.CarFood1:   # Hot Roddy's Road-Ready Coffee (Phantom Liberty, illegal)
     - !append-once CyberPNK.Weights.Drinks.Cup
 
 # FOOD
-# --- Food / Small (snacks)         ---
+# === Food / Small (snacks)         ===
 Items.LowQualityFood7:   # Orgiatic Omniflave
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Small
@@ -593,8 +593,8 @@ Items.GoodQualityFood12:   # Tofu'd Tuna and Pineapple Pizza
 Items.JudyFood1:   # Ham and Mushroom Pizza
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Small
-#
-# --- Food / Medium (packaged food) ---
+
+# === Food / Medium (packaged food) ===
 Items.MediumQualityFood3:   # Slaughterhouse Jerky
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Medium
@@ -649,8 +649,8 @@ Items.NetrunnerFood2:   # Phish & Chips (Phantom Liberty, illegal)
 Items.StealthFood1:   # Exotic flora and fungi mystery bag (Phantom Liberty, illegal)
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Medium
-#
-# --- Food / Large (meals)          ---
+
+# === Food / Large (meals)          ===
 Items.HealthFood2:   # Militech MRE (Phantom Liberty, illegal)
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Large
@@ -696,8 +696,8 @@ Items.PanamFood1:   # Galician Pierogi
 Items.HealthFood3:   # Hefty Chef Fettuccine Alfredo XXL (Phantom Liberty, illegal)
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Large
-#
-# --- Food / Permanent (meals)          ---
+
+# === Food / Permanent (meals)          ===
 Items.PermanentHealthFood:   # Prototype Pseudoembryonic Cell Builder (Phantom Liberty, permanent)
   statModifiers:
     - !append-once CyberPNK.Weights.Food.Medium

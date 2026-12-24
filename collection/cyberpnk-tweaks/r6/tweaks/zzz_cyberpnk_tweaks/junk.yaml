@@ -1,0 +1,485 @@
+# === Junk and Jewellery ===
+#
+# Weights in pounds
+#
+# Junk: tiny (trinkets)
+CyberPNK.Weights.Junk.Tiny:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Junk: small (fits on your hand)
+CyberPNK.Weights.Junk.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Junk: Medium (tools, bottles, cans)
+CyberPNK.Weights.Junk.Medium:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Junk: Large (bulky)
+CyberPNK.Weights.Junk.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.0
+
+# Jewellery: Small (rings, earrings, pins)
+CyberPNK.Weights.Jewellery.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+# Jewellery: Large (necklaces, bracelets, watches)
+CyberPNK.Weights.Jewellery.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.3
+
+# JUNK
+# === Animals ===
+Items.AnimalsJunkItem1:   # Broken Metal Fangs
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.AnimalsJunkItem2:   # Grappling Gloves
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.AnimalsJunkItem3:   # Jaguar Patch
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Casino (misc) ===
+Items.CasinoJunkItem1:   # Dice
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoJunkItem2:   # Joker
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoJunkItem3:   # Cards
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Casino (poor) ===
+Items.CasinoPoorJunkItem1:   # Damaged Poker Chip
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoPoorJunkItem2:   # Drink Umbrella
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoPoorJunkItem3:   # Ashtray
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+
+# === Casino (rich) ===
+Items.CasinoRichJunkItem1:   # Cufflinks
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoRichJunkItem2:   # NCU Signet Ring
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.CasinoRichJunkItem3:   # Cigar
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Corporation ===
+Items.GenericCorporationJunkItem1:   # Stress Ball
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericCorporationJunkItem2:   # Stapler
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericCorporationJunkItem3:   # Hygiene Bag
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericCorporationJunkItem4:   # NDA
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericCorporationJunkItem5:   # Drip Coffee Maker
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Large
+
+# === Gang ===
+Items.GenericGangJunkItem1:   # Golden Chain
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericGangJunkItem2:   # Tattoo Needle
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericGangJunkItem3:   # Lighter
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericGangJunkItem4:   # Counterfeit Documents
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericGangJunkItem5:   # Bloody Knife
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+
+# === Generic ===
+Items.GenericJunkItem1:   # Vinyl Record
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem2:   # Vinyl Record
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem3:   # Vinyl Record
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem4:   # Medical Gauze
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem5:   # Guitar Pick
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem6:   # Ritual Bowl
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericJunkItem7:   # Flare
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem8:   # Hand Fan
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem9:   # Hand Fan
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem10:   # Rosary
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem11:   # Voodoo Rosary
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem12:   # Spray Paint
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericJunkItem13:   # Spray Paint
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericJunkItem14:   # Lottery Scratchcard
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem15:   # Hair Wax
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem16:   # Perfume
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem17:   # Perfume
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem18:   # Medical Forceps
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem19:   # Surgical Scissors
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem20:   # Pack of Cards
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem21:   # Pack of Cards
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem22:   # Pipe
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem23:   # Pack of Cigarettes
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem24:   # Pack of Cigarettes
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem25:   # Cube
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem26:   # Candles
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericJunkItem27:   # Incense
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem28:   # Condoms
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem29:   # Bubble Gum
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericJunkItem30:   # Bubble Gum
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Generic (poor) ===
+Items.GenericPoorJunkItem1:   # Disinfectant
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericPoorJunkItem2:   # Old Can
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.GenericPoorJunkItem3:   # Glow Stick
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.GenericPoorJunkItem4:   # Damaged Clothes
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericPoorJunkItem5:   # Spray Paint
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+
+# === Generic (rich) ===
+Items.GenericRichJunkItem1:   # Champagne Bucket
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Large
+Items.GenericRichJunkItem2:   # Abstract Painting
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Large
+Items.GenericRichJunkItem3:   # Cashmere Wool
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericRichJunkItem4:   # Cheese Knives
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.GenericRichJunkItem5:   # Crystal Decanter
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Large
+
+# === Maelstrom ===
+Items.MaelstromJunkItem1:   # Subdermal LED Diodes
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.MaelstromJunkItem2:   # Soldering Iron
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.MaelstromJunkItem3:   # Broken Eye Implant
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Militech ===
+Items.MilitechJunkItem1:   # Thigh Holster
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.MilitechJunkItem2:   # Military Pocket Knife
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.MilitechJunkItem3:   # Digital Compass
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+
+# === Moxies ===
+Items.MoxiesJunkItem1:   # Fluorescent Lipstick
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.MoxiesJunkItem2:   # Torn Fishnets
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.MoxiesJunkItem3:   # Condom
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Nomads ===
+Items.NomadsJunkItem1:   # Brake Fluid
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.NomadsJunkItem2:   # NUSA Map
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.NomadsJunkItem3:   # Mess Kit
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+
+# === Scavengers ===
+Items.ScavengersJunkItem1:   # Dull Scalpel
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.ScavengersJunkItem2:   # Handcuffs
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.ScavengersJunkItem3:   # Used Airhypo
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Sex toys 69 *wink* *wink* ===
+Items.SexToyJunkItem1:   # Gag
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.SexToyJunkItem2:   # Studded Dildo
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.SexToyJunkItem3:   # Pilomancer 3000
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.SexToyJunkItem4:   # Trans-Anal Exxxpress
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.SexToyJunkItem5:   # Protector
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.SexToyJunkItem6:   # Luv Compartment
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+
+# === Sixth Street ===
+Items.SixthStreetJunkItem1:   # NUSA Pin
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.SixthStreetJunkItem2:   # Shortwave Transmitter
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.SixthStreetJunkItem3:   # Military Canteen
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+
+# === Souvenirs ===
+Items.SouvenirJunkItem1:   # Postcard from Night City
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.SouvenirJunkItem2:   # Souvenir Magnet
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.SouvenirJunkItem3:   # Shell Casing Keychain
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.SouvenirJunkItem4:   # Souvenir License Plate
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+
+# === Tyger Claws ===
+Items.TygerClawsJunkItem1:   # Omamori
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.TygerClawsJunkItem2:   # Chopsticks
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.TygerClawsJunkItem3:   # Hanafuda Cards
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Valentinos ===
+Items.ValentinosJunkItem1:   # Hair Gel
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+Items.ValentinosJunkItem2:   # Calavera
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Medium
+Items.ValentinosJunkItem3:   # Decorative Spoon
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+
+# === Voodoo Boys ===
+Items.VoodooBoysJunkItem1:   # Shard with Loa symbols
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.VoodooBoysJunkItem2:   # Luminescent Chalk
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.VoodooBoysJunkItem3:   # Candle
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+
+# === Wraiths ===
+Items.WraithsJunkItem1:   # Tire Iron
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Large
+Items.WraithsJunkItem2:   # Bloody Bandage
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Tiny
+Items.WraithsJunkItem3:   # Turquoise Hair Dye
+  statModifiers:
+    - !append-once CyberPNK.Weights.Junk.Small
+
+# JEWELLERY
+# === Animals ===
+Items.AnimalsJewellery1:   # Syn-fang Necklace
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.AnimalsJewellery2:   # Leather Bracelet
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.AnimalsJewellery3:   # Studded Choker
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+
+# === High quality ===
+Items.HighQualityJewellery1:   # Silver Watch
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.HighQualityJewellery2:   # Raven Skull Pendant
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.HighQualityJewellery3:   # Wooden Beads
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.HighQualityJewellery4:   # Shell Ring
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.HighQualityJewellery5:   # Titanium Ring
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+
+# === Low quality ===
+Items.LowQualityJewellery1:   # Bullet Pendant
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.LowQualityJewellery2:   # Cable Necklace
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.LowQualityJewellery3:   # Plastic Beads
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.LowQualityJewellery4:   # Nut Ring
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.LowQualityJewellery5:   # PCB Earrings
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+
+# === Medium quality ===
+Items.MediumQualityJewellery1:   # Dog Tag
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.MediumQualityJewellery2:   # Brass Earrings
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.MediumQualityJewellery3:   # LED Bracelets
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.MediumQualityJewellery4:   # Velvet O-Ring Choker
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.MediumQualityJewellery5:   # Hairpin with Bow
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+
+# === Tyger Claws ===
+Items.TygerClawsJewellery1:   # Silver Wrap Earrings
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.TygerClawsJewellery2:   # Yin Yang Medallion
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.TygerClawsJewellery3:   # Kanji Pendant
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+
+# === Valentinos ===
+Items.ValentinosJewellery1:   # Santa Muerte Brooch
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.ValentinosJewellery2:   # ValentinosJewellery2 (sem nome na wiki)
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.ValentinosJewellery3:   # Skull Ring
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small
+Items.ValentinosJewellery4:   # Gold Cross
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Large
+Items.ValentinosJewellery5:   # Signet Ring with Initials
+  statModifiers:
+    - !append-once CyberPNK.Weights.Jewellery.Small

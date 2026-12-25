@@ -2,7 +2,7 @@ AmmoExpanded.StockQty_Tier1_Common:
   $type: gamedataConstantStatModifier_Record
   modifierType: Additive
   statType: BaseStats.Quantity
-  value: 1000
+  value: 900
 
 AmmoExpanded.StockQty_Tier2_Uncommon:
   $type: gamedataConstantStatModifier_Record

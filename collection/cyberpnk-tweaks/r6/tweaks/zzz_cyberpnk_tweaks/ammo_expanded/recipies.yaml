@@ -17,7 +17,7 @@ AmmoExpanded.Recipe_Cal243Win_NL:
   buyPrice: [DPAE_Price.Cal243Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal243Win_HE:
-  buyPrice: [DPAE_Price.Cal243Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal243Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal308Win_AP:
   buyPrice: [DPAE_Price.Cal308Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -38,7 +38,7 @@ AmmoExpanded.Recipe_Cal308Win_NL:
   buyPrice: [DPAE_Price.Cal308Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal308Win_HE:
-  buyPrice: [DPAE_Price.Cal308Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal308Win_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal45Super_AP:
   buyPrice: [DPAE_Price.Cal45Super_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -62,7 +62,7 @@ AmmoExpanded.Recipe_Cal45Super_NL:
   buyPrice: [DPAE_Price.Cal45Super_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal45Super_HE:
-  buyPrice: [DPAE_Price.Cal45Super_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal45Super_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal45WinMag_AP:
   buyPrice: [DPAE_Price.Cal45WinMag_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -86,7 +86,7 @@ AmmoExpanded.Recipe_Cal45WinMag_NL:
   buyPrice: [DPAE_Price.Cal45WinMag_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal45WinMag_HE:
-  buyPrice: [DPAE_Price.Cal45WinMag_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal45WinMag_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal454Casull_AP:
   buyPrice: [DPAE_Price.Cal454Casull_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -110,7 +110,7 @@ AmmoExpanded.Recipe_Cal454Casull_NL:
   buyPrice: [DPAE_Price.Cal454Casull_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal454Casull_HE:
-  buyPrice: [DPAE_Price.Cal454Casull_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal454Casull_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal50AE_AP:
   buyPrice: [DPAE_Price.Cal50AE_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -131,7 +131,7 @@ AmmoExpanded.Recipe_Cal50AE_NL:
   buyPrice: [DPAE_Price.Cal50AE_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal50AE_HE:
-  buyPrice: [DPAE_Price.Cal50AE_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal50AE_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal50BeowulfOni_AP:
   buyPrice: [DPAE_Price.Cal50BeowulfOni_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -152,7 +152,7 @@ AmmoExpanded.Recipe_Cal50BeowulfOni_NL:
   buyPrice: [DPAE_Price.Cal50BeowulfOni_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal50BeowulfOni_HE:
-  buyPrice: [DPAE_Price.Cal50BeowulfOni_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal50BeowulfOni_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal50BMG_AP:
   buyPrice: [DPAE_Price.Cal50BMG_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -173,7 +173,7 @@ AmmoExpanded.Recipe_Cal50BMG_NL:
   buyPrice: [DPAE_Price.Cal50BMG_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal50BMG_HE:
-  buyPrice: [DPAE_Price.Cal50BMG_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal50BMG_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal500Malour:
   buyPrice: [DPAE_Price.Cal500Malour_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier1_Common]
@@ -185,7 +185,7 @@ AmmoExpanded.Recipe_Cal500Malour_INC:
   buyPrice: [DPAE_Price.Cal500Malour_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal500Malour_HE:
-  buyPrice: [DPAE_Price.Cal500Malour_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal500Malour_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal10GaugeBuck_Slug:
   buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -194,10 +194,10 @@ AmmoExpanded.Recipe_Cal10GaugeBuck_INC:
   buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal10GaugeBuck_HE:
-  buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal10GaugeBuck_Dezerter_HE:
-  buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal10GaugeBuck_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal10GaugeFlech_EMP:
   buyPrice: [DPAE_Price.Cal10GaugeFlech_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -218,10 +218,10 @@ AmmoExpanded.Recipe_Cal10x40Rocket_EMP:
   buyPrice: [DPAE_Price.Cal10x40Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal10x40Rocket_HE:
-  buyPrice: [DPAE_Price.Cal10x40Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal10x40Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal10x40Rocket_Divided_CHEM:
-  buyPrice: [DPAE_Price.Cal10x40Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal10x40Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal10mmAuto_AP:
   buyPrice: [DPAE_Price.Cal10mmAuto_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -242,7 +242,7 @@ AmmoExpanded.Recipe_Cal10mmAuto_NL:
   buyPrice: [DPAE_Price.Cal10mmAuto_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal10mmAuto_HE:
-  buyPrice: [DPAE_Price.Cal10mmAuto_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal10mmAuto_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal10x20TF_EMP:
   buyPrice: [DPAE_Price.Cal10x20TF_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -260,7 +260,7 @@ AmmoExpanded.Recipe_Cal12Gauge_INC:
   buyPrice: [DPAE_Price.Cal12Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal12Gauge_HE:
-  buyPrice: [DPAE_Price.Cal12Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal12Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal12p3x41UdaR_AP:
   buyPrice: [DPAE_Price.Cal12p3x41UdaR_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -278,7 +278,7 @@ AmmoExpanded.Recipe_Cal12p3x41UdaR_CHEM:
   buyPrice: [DPAE_Price.Cal12p3x41UdaR_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal12p3x41UdaR_HE:
-  buyPrice: [DPAE_Price.Cal12p3x41UdaR_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal12p3x41UdaR_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal12p7x70Rocket_INC:
   buyPrice: [DPAE_Price.Cal12p7x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -290,7 +290,7 @@ AmmoExpanded.Recipe_Cal12p7x70Rocket_EMP:
   buyPrice: [DPAE_Price.Cal12p7x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal12p7x70Rocket_HE:
-  buyPrice: [DPAE_Price.Cal12p7x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal12p7x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal12x45Rocket_INC:
   buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -302,10 +302,10 @@ AmmoExpanded.Recipe_Cal12x45Rocket_EMP:
   buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal12x45Rocket_HE:
-  buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal12x45Rocket_Hercules_CHEM:
-  buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal12x45Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal14x40TSlug_EMP:
   buyPrice: [DPAE_Price.Cal14x40TSlug_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -317,7 +317,7 @@ AmmoExpanded.Recipe_Cal14x40TSlug_CHEM:
   buyPrice: [DPAE_Price.Cal14x40TSlug_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal14x40TSlug_HE:
-  buyPrice: [DPAE_Price.Cal14x40TSlug_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal14x40TSlug_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal14x70TSlugHE:
   buyPrice: [DPAE_Price.Cal14x70TSlugHE_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier1_Common]
@@ -332,7 +332,7 @@ AmmoExpanded.Recipe_Cal15x55Rocket_EMP:
   buyPrice: [DPAE_Price.Cal15x55Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal15x55Rocket_HE:
-  buyPrice: [DPAE_Price.Cal15x55Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal15x55Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal15x80TSpike_EMP:
   buyPrice: [DPAE_Price.Cal15x80TSpike_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -353,7 +353,7 @@ AmmoExpanded.Recipe_Cal18x70Rocket_EMP:
   buyPrice: [DPAE_Price.Cal18x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal18x70Rocket_HE:
-  buyPrice: [DPAE_Price.Cal18x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal18x70Rocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal20x102Vulcan_INC:
   buyPrice: [DPAE_Price.Cal20x102Vulcan_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -365,7 +365,7 @@ AmmoExpanded.Recipe_Cal20x102Vulcan_EMP:
   buyPrice: [DPAE_Price.Cal20x102Vulcan_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal20x102Vulcan_HE:
-  buyPrice: [DPAE_Price.Cal20x102Vulcan_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal20x102Vulcan_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal22x126AC_INC:
   buyPrice: [DPAE_Price.Cal22x126AC_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -377,7 +377,7 @@ AmmoExpanded.Recipe_Cal22x126AC_EMP:
   buyPrice: [DPAE_Price.Cal22x126AC_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal22x126AC_HE:
-  buyPrice: [DPAE_Price.Cal22x126AC_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal22x126AC_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal23x152Sov_INC:
   buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -389,10 +389,10 @@ AmmoExpanded.Recipe_Cal23x152Sov_CHEM:
   buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal23x152Sov_HE:
-  buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal23x152Sov_Sparky_EMP:
-  buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal23x152Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal3x10FlechCluster:
   buyPrice: [DPAE_Price.Cal3x10FlechCluster_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier1_Common]
@@ -407,7 +407,7 @@ AmmoExpanded.Recipe_Cal4Gauge_EMP:
   buyPrice: [DPAE_Price.Cal4Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal4Gauge_HE:
-  buyPrice: [DPAE_Price.Cal4Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal4Gauge_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal4p7x10TF_EMP:
   buyPrice: [DPAE_Price.Cal4p7x10TF_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -437,7 +437,7 @@ AmmoExpanded.Recipe_Cal5p45CT_NL:
   buyPrice: [DPAE_Price.Cal5p45CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal5p45CT_HE:
-  buyPrice: [DPAE_Price.Cal5p45CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal5p45CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal5p56x45NUSA_AP:
   buyPrice: [DPAE_Price.Cal5p56x45NUSA_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -458,7 +458,7 @@ AmmoExpanded.Recipe_Cal5p56x45NUSA_NL:
   buyPrice: [DPAE_Price.Cal5p56x45NUSA_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal5p56x45NUSA_HE:
-  buyPrice: [DPAE_Price.Cal5p56x45NUSA_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal5p56x45NUSA_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal5p56CT_AP:
   buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -479,10 +479,10 @@ AmmoExpanded.Recipe_Cal5p56CT_NL:
   buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal5p56CT_HE:
-  buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal5p56CT_Psalm_HE:
-  buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal5p56CT_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal5p7x28TF_EMP:
   buyPrice: [DPAE_Price.Cal5p7x28TF_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -503,7 +503,7 @@ AmmoExpanded.Recipe_Cal6p5x25Minirocket_CHEM:
   buyPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal6p5x25Minirocket_HE:
-  buyPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal6p5x25Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal6p5Arasaka_AP:
   buyPrice: [DPAE_Price.Cal6p5Arasaka_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -524,7 +524,7 @@ AmmoExpanded.Recipe_Cal6p5Arasaka_NL:
   buyPrice: [DPAE_Price.Cal6p5Arasaka_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal6p5Arasaka_HE:
-  buyPrice: [DPAE_Price.Cal6p5Arasaka_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal6p5Arasaka_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal7p62x39Sov_AP:
   buyPrice: [DPAE_Price.Cal7p62x39Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -545,7 +545,7 @@ AmmoExpanded.Recipe_Cal7p62x39Sov_NL:
   buyPrice: [DPAE_Price.Cal7p62x39Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal7p62x39Sov_HE:
-  buyPrice: [DPAE_Price.Cal7p62x39Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal7p62x39Sov_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal8x30RailF_EMP:
   buyPrice: [DPAE_Price.Cal8x30RailF_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
@@ -575,10 +575,10 @@ AmmoExpanded.Recipe_Cal9p5x35Minirocket_CHEM:
   buyPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]
 
 AmmoExpanded.Recipe_Cal9p5x35Minirocket_HE:
-  buyPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal9p5x35Minirocket_Yinglong_EMP:
-  buyPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5]
+  buyPrice: [DPAE_Price.Cal9p5x35Minirocket_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier5_Legendary]
 
 AmmoExpanded.Recipe_Cal9x19_AP:
   buyPrice: [DPAE_Price.Cal9x19_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
@@ -599,7 +599,7 @@ AmmoExpanded.Recipe_Cal9x19_NL:
   buyPrice: [DPAE_Price.Cal9x19_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier2_Uncommon]
 
 AmmoExpanded.Recipe_Cal9x19_HE:
-  buyPrice: [DPAE_Price.Cal9x19_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4]
+  buyPrice: [DPAE_Price.Cal9x19_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier4_Epic]
 
 AmmoExpanded.Recipe_Cal9x30TF_EMP:
   buyPrice: [DPAE_Price.Cal9x30TF_Base, Price.BuyPrice_StreetCred_Discount, AmmoExpanded.RecipePrice_Tier3_Rare]

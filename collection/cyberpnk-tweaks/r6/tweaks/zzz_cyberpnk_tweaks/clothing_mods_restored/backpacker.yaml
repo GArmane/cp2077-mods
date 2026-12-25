@@ -1,0 +1,29 @@
+# Backpacker
+Items.CMR_Backpacker_$(rarity):
+    $instances:
+    -   { rarity: Common, capacity: 5, next: Items.CMR_Backpacker_Uncommon }
+    -   { rarity: Uncommon, capacity: 10, next: Items.CMR_Backpacker_Rare }
+    -   { rarity: Rare, capacity: 15, next: Items.CMR_Backpacker_Epic }
+    -   { rarity: Epic, capacity: 20, next: Items.CMR_Backpacker_Legendary }
+    -   { rarity: Legendary, capacity: 25, next: None }
+    $base: Items.PantsFabricEnhancer
+    displayName: LocKey("CMR_Backpacker")
+    icon:
+      atlasResourcePath: clothingmodicons.inkatlas
+      atlasPartName: LegsCyan
+    quality: Quality.$(rarity)
+    nextUpgradeItem: $(next)
+    OnAttach: 
+    - !append 
+        $base: Items.FabricEnhancerAbilityBase
+        UIData:
+            $type: GameplayLogicPackageUIData
+            localizedDescription: LocKey("CMR_Backpacker_Desc")
+            floatValues:
+              - $(capacity)   
+    statModifiers:
+    - !append
+        $type: gamedataConstantStatModifier_Record
+        value: $(capacity) 
+        modifierType: Additive
+        statType: BaseStats.CarryCapacity

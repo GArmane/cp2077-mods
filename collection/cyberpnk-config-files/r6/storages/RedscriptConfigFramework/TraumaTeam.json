@@ -3,7 +3,7 @@
   "autoRenewDefault": true,
   "costCurveEnabled": false,
   "randomFeesEnabled": true,
-  "hospitalBaseFee": 5000,
+  "hospitalBaseFee": 8000,
   "yieldNearStoryObjective": true,
   "storyObjectiveRadius": 150,
   "arrivalGraceSeconds": 15,

@@ -40,7 +40,7 @@
   "bisectVehicleCamera": true,
   "headWaitMode": 1.0,
   "headWaitContext": 2.0,
-  "headWaitVehicleView": 0.1,
+  "headWaitVehicleView": 0.2,
   "headDarkWindow": 3.0,
   "headRetryInterval": 1.0,
   "headRetryCount": 3,
@@ -243,8 +243,8 @@
   "inertiaBikeSteeringDamp": 0.05,
   "inertiaBikeDisplacementThresholdFwd": 0.015,
   "inertiaBikeMaxDisplacementFwd": 0.012,
-  "inertiaBikeMaxDisplacementBack": -0.02500001,
-  "inertiaBikeMaxDisplacementLeft": -0.14000002,
+  "inertiaBikeMaxDisplacementBack": -0.025,
+  "inertiaBikeMaxDisplacementLeft": -0.14,
   "inertiaBikeMaxDisplacementRight": 0.14,
   "inertiaBikeMaxDisplacementUp": 0.01,
   "inertiaBikeMaxDisplacementDown": -0.01,
@@ -260,11 +260,5 @@
   "inertiaBikeImpactDamperDamp": 0.4,
   "inertiaBikeImpactStrengthCoef": 0.002,
   "inertiaBikeImpactThreshold": 2.0,
-  "inertiaBikeDirectionFollowMaxVelocity": 80.0,
-  "veh.x": 0.0,
-  "veh.z": 0.0,
-  "veh.y": 0.0,
-  "veh.pitch": 0.0,
-  "veh.fov": 0.0,
-  "veh.sensitivity": 0.0
+  "inertiaBikeDirectionFollowMaxVelocity": 80.0
 }

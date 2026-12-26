@@ -40,13 +40,10 @@
   "TNV_Toggle_Key": 78,
   "TNV_Toggle_Mod": 148,
   "TNV_Toggle_Gamepad": 139,
-  "TNV_Heat_Key": 85,
+  "TNV_Heat_Key": 76,
   "TNV_Heat_Mod": 0,
   "TNV_Heat_Gamepad": 0,
   "Inj_Doctor_Key": 70,
   "Inj_Doctor_Mod": 0,
-  "Inj_Doctor_Gamepad": 138,
-  "FACC_Disassemble_Key": 162,
-  "FACC_Disassemble_Mod": 0,
-  "FACC_Disassemble_Gamepad": 138
+  "Inj_Doctor_Gamepad": 138
 }

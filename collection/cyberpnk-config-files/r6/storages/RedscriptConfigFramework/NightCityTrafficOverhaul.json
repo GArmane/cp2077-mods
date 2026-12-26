@@ -1,7 +1,7 @@
 {
   "modEnabled": true,
   "trafficHijackDifficulty": 0,
-  "lockVehicles": true,
+  "lockVehicles": false,
   "securityCostBonus": 0,
   "dynamicLights": true,
   "utilityLights": true,
@@ -155,7 +155,7 @@
   "fleetPeriodTyger": 3,
   "fleetPeriodValentinos": 3,
   "fleetPeriodVoodoo": 4,
-  "fleetPeriodWraiths": 8,
+  "fleetPeriodWraiths": 4,
   "fleetPeriodNcpd": 2,
   "fleetPeriodArasaka": 0,
   "fleetPeriodKangTao": 0,

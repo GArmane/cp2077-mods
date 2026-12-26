@@ -1,0 +1,22 @@
+{
+    "Authentic Shift": {
+        "engine_off": 0,
+        "respawn_vehicle": 0
+    },
+    "RagdollPhysicsSuite": {
+        "rpo_inspector_toggle": 0,
+        "rpo_suite_toggle": 0
+    },
+    "cet": {
+        "overlay_key": 34058472181989376
+    },
+    "hud_fixes": {
+        "restoreHUD": 0,
+        "toggleHUDautohide": 0
+    },
+    "tdo": {
+        "TDOCinematicHideAll": 0,
+        "TDOCinematicHideQuantumMarker": 0,
+        "TDOCinematicHideScanBar": 0
+    }
+}

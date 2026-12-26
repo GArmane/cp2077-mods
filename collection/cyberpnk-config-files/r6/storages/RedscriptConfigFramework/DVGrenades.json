@@ -2,7 +2,7 @@
   "modON": true,
   "fuseSeconds": 4.5,
   "cookEnabled": false,
-  "dropEnemyMult": 1.0,
+  "dropEnemyMult": 0.5,
   "dropContainerMult": 1.0,
   "basePrice": 100.0,
   "learnChance": 1.0,

@@ -1,6 +1,6 @@
 {
   "modON": true,
-  "comaDays": 14,
+  "comaDays": 15,
   "pollIntervalSeconds": 30.0,
   "debugON": false
 }

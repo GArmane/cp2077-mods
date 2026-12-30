@@ -1,0 +1,817 @@
+# Armor price multipliers.
+CyberPNK.Prices.LightArmor25PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 0.75
+
+CyberPNK.Prices.LightArmor50PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 0.9
+
+CyberPNK.Prices.MediumArmor50PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.0
+
+CyberPNK.Prices.MediumArmor75PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.05
+
+CyberPNK.Prices.MediumArmor100PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.HeavyArmor150PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.5
+
+CyberPNK.Prices.HeavyArmor200PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.75
+
+CyberPNK.Prices.HeavyArmor300PriceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 2.0
+
+# Bonus price multipliers.
+CyberPNK.Prices.CarryCapacityMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.ChemicalResistanceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.EnemyUploadTimeMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.EnemyVisibilityMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.05
+
+CyberPNK.Prices.ExplosiveReductionMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.MeleeReductionMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.NightVisionMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.ReloadTimeMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.QuickhackUploadTimeMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.QuickhackDamageResistanceMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.ThermalVisionMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.1
+
+CyberPNK.Prices.WeaponZoomMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.05
+
+# Unused??
+CyberPNK.Prices.HealthItemRechargeMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.0
+
+# Unused??
+CyberPNK.Prices.GrenadeRechargeTimeMultiplier:
+  $type: ConstantStatModifier
+  statType: BaseStats.Price
+  modifierType: Multiplier
+  value: 1.0
+
+# === HEAVY ARMOR ===
+# Heavy Armorjacks | Armor Value: 300
+Items.$(heavyJacket300):
+  $instances:
+    - { heavyJacket300: SQ030_MaxTac_Chest }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor300PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor300PriceMultiplier
+
+# Heavy Helmets | Armor Value: 200
+Items.$(heavyHelmet200):
+  $instances:
+    - { heavyHelmet200: SQ030_MaxTac_Helmet }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor200PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor200PriceMultiplier
+
+# Heavy Armorvests | Armor Value: 200
+Items.$(heavyVest200):
+  $instances:
+    - { heavyVest200: Vest_01_basic_01 }
+    - { heavyVest200: Vest_01_basic_02 }
+    - { heavyVest200: Vest_01_old_01 }
+    - { heavyVest200: Vest_01_old_02 }
+    - { heavyVest200: Vest_01_rich_01 }
+    - { heavyVest200: Vest_01_rich_02 }
+    - { heavyVest200: Vest_02_basic_01 }
+    - { heavyVest200: Vest_02_basic_02 }
+    - { heavyVest200: Vest_02_old_01 }
+    - { heavyVest200: Vest_02_old_02 }
+    - { heavyVest200: Vest_02_rich_01 }
+    - { heavyVest200: Vest_02_rich_02 }
+    - { heavyVest200: Vest_13_basic_01 }
+    - { heavyVest200: Vest_13_basic_02 }
+    - { heavyVest200: Vest_13_rich_01 }
+    - { heavyVest200: Vest_13_rich_02 }
+    - { heavyVest200: Vest_13_rich_03 }
+    - { heavyVest200: Vest_13_rich_04 }
+    - { heavyVest200: Vest_21_basic_01 }
+    - { heavyVest200: Vest_21_basic_02 }
+    - { heavyVest200: Vest_21_basic_03 }
+    - { heavyVest200: Vest_21_basic_04 }
+    - { heavyVest200: Vest_21_old_01 }
+    - { heavyVest200: Vest_21_old_02 }
+    - { heavyVest200: Vest_21_old_03 }
+    - { heavyVest200: Vest_21_old_04 }
+    - { heavyVest200: Vest_21_rich_01 }
+    - { heavyVest200: Vest_21_rich_02 }
+    - { heavyVest200: Vest_21_rich_03 }
+    - { heavyVest200: Vest_21_rich_04 }
+    - { heavyVest200: Vest_22_rich_01 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor200PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor200PriceMultiplier
+
+# Heavy Helmets | Armor Value: 150
+Items.$(heavyHelmet150):
+  $instances:
+    - { heavyHelmet150: Helmet_01_basic_01 }
+    - { heavyHelmet150: Helmet_01_basic_02 }
+    - { heavyHelmet150: Helmet_01_basic_03 }
+    - { heavyHelmet150: Helmet_01_old_01 }
+    - { heavyHelmet150: Helmet_01_rich_01 }
+    - { heavyHelmet150: Helmet_01_rich_02 }
+    - { heavyHelmet150: Helmet_02_basic_01 }
+    - { heavyHelmet150: Helmet_02_basic_02 }
+    - { heavyHelmet150: Helmet_02_basic_03 }
+    - { heavyHelmet150: Helmet_02_basic_04 }
+    - { heavyHelmet150: Helmet_02_old_01 }
+    - { heavyHelmet150: Helmet_02_old_02 }
+    - { heavyHelmet150: Helmet_02_old_03 }
+    - { heavyHelmet150: Helmet_02_old_04 }
+    - { heavyHelmet150: Helmet_02_rich_01 }
+    - { heavyHelmet150: Helmet_02_rich_02 }
+    - { heavyHelmet150: Helmet_02_rich_03 }
+    - { heavyHelmet150: Helmet_02_rich_04 }
+    - { heavyHelmet150: Helmet_07_basic_01 }
+    - { heavyHelmet150: Helmet_07_basic_02 }
+    - { heavyHelmet150: Helmet_07_basic_03 }
+    - { heavyHelmet150: Helmet_07_old_01 }
+    - { heavyHelmet150: Helmet_07_old_02 }
+    - { heavyHelmet150: Helmet_07_old_03 }
+    - { heavyHelmet150: Helmet_07_old_04 }
+    - { heavyHelmet150: Helmet_07_old_05 }
+    - { heavyHelmet150: Helmet_07_rich_01 }
+    - { heavyHelmet150: Helmet_07_rich_02 }
+    - { heavyHelmet150: Helmet_07_rich_03 }
+    - { heavyHelmet150: Helmet_08_basic_04 }
+    - { heavyHelmet150: Helmet_08_old_01 }
+    - { heavyHelmet150: Helmet_08_old_02 }
+    - { heavyHelmet150: Helmet_08_old_03 }
+    - { heavyHelmet150: Helmet_08_rich_01 }
+    - { heavyHelmet150: Helmet_08_rich_02 }
+    - { heavyHelmet150: Helmet_08_rich_03 }
+    - { heavyHelmet150: Helmet_08_rich_04 }
+    - { heavyHelmet150: Helmet_09_basic_01 }
+    - { heavyHelmet150: Helmet_09_basic_02 }
+    - { heavyHelmet150: Helmet_09_basic_03 }
+    - { heavyHelmet150: Helmet_09_old_01 }
+    - { heavyHelmet150: Helmet_09_old_02 }
+    - { heavyHelmet150: Helmet_09_rich_01 }
+    - { heavyHelmet150: Helmet_09_rich_02 }
+    - { heavyHelmet150: Helmet_09_rich_03 }
+    - { heavyHelmet150: Helmet_09_rich_04 }
+    - { heavyHelmet150: Helmet_09_rich_05 }
+    - { heavyHelmet150: Helmet_11_basic_01 }
+    - { heavyHelmet150: Helmet_11_basic_02 }
+    - { heavyHelmet150: Helmet_11_basic_03 }
+    - { heavyHelmet150: Helmet_11_old_01 }
+    - { heavyHelmet150: Helmet_11_old_02 }
+    - { heavyHelmet150: Helmet_11_old_03 }
+    - { heavyHelmet150: Helmet_11_rich_01 }
+    - { heavyHelmet150: Helmet_11_rich_02 }
+    - { heavyHelmet150: Helmet_11_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor150PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor150PriceMultiplier
+
+# Heavy Armorvests | Armor Value: 150
+Items.$(heavyVest150):
+  $instances:
+    - { heavyVest150: Vest_22_basic_01 }
+    - { heavyVest150: Vest_22_basic_02 }
+    - { heavyVest150: Vest_22_basic_03 }
+    - { heavyVest150: Vest_22_basic_04 }
+    - { heavyVest150: Vest_22_old_01 }
+    - { heavyVest150: Vest_22_old_02 }
+    - { heavyVest150: Vest_22_old_03 }
+    - { heavyVest150: Vest_22_old_04 }
+    - { heavyVest150: Vest_22_rich_02 }
+    - { heavyVest150: Vest_22_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor150PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HeavyArmor150PriceMultiplier
+
+# === MEDIUM ARMOR ===
+
+# Medium Helmets | Armor Value: 100
+Items.$(mediumHelmet100):
+  $instances:
+    - { mediumHelmet100: Helmet_10_basic_01 }
+    - { mediumHelmet100: Helmet_10_basic_02 }
+    - { mediumHelmet100: Helmet_10_basic_03 }
+    - { mediumHelmet100: Helmet_10_basic_04 }
+    - { mediumHelmet100: Helmet_10_old_01 }
+    - { mediumHelmet100: Helmet_10_old_02 }
+    - { mediumHelmet100: Helmet_10_old_03 }
+    - { mediumHelmet100: Helmet_10_rich_01 }
+    - { mediumHelmet100: Helmet_10_rich_02 }
+    - { mediumHelmet100: Helmet_10_rich_03 }
+    - { mediumHelmet100: Helmet_10_rich_04 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.MediumArmor100PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.MediumArmor100PriceMultiplier
+
+# Medium Armorvests | Armor Value: 100
+Items.$(mediumVest100):
+  $instances:
+    - { mediumVest100: Vest_03_basic_01 }
+    - { mediumVest100: Vest_03_basic_02 }
+    - { mediumVest100: Vest_03_old_01 }
+    - { mediumVest100: Vest_03_old_02 }
+    - { mediumVest100: Vest_03_rich_01 }
+    - { mediumVest100: Vest_03_rich_02 }
+    - { mediumVest100: Vest_04_basic_01 }
+    - { mediumVest100: Vest_04_basic_02 }
+    - { mediumVest100: Vest_04_old_01 }
+    - { mediumVest100: Vest_04_old_02 }
+    - { mediumVest100: Vest_04_rich_01 }
+    - { mediumVest100: Vest_04_rich_02 }
+    - { mediumVest100: Vest_06_basic_01 }
+    - { mediumVest100: Vest_06_basic_02 }
+    - { mediumVest100: Vest_06_old_01 }
+    - { mediumVest100: Vest_06_old_02 }
+    - { mediumVest100: Vest_06_rich_01 }
+    - { mediumVest100: Vest_06_rich_02 }
+    - { mediumVest100: Vest_06_rich_03 }
+    - { mediumVest100: Vest_06_rich_04 }
+    - { mediumVest100: Vest_08_basic_01 }
+    - { mediumVest100: Vest_08_basic_02 }
+    - { mediumVest100: Vest_08_old_01 }
+    - { mediumVest100: Vest_08_old_02 }
+    - { mediumVest100: Vest_08_rich_01 }
+    - { mediumVest100: Vest_08_rich_02 }
+    - { mediumVest100: Vest_12_basic_01 }
+    - { mediumVest100: Vest_12_basic_02 }
+    - { mediumVest100: Vest_12_old_01 }
+    - { mediumVest100: Vest_12_old_02 }
+    - { mediumVest100: Vest_12_rich_01 }
+    - { mediumVest100: Vest_12_rich_02 }
+    - { mediumVest100: Vest_23_basic_03 }
+    - { mediumVest100: Vest_23_old_01 }
+    - { mediumVest100: Vest_23_rich_01 }
+    - { mediumVest100: Vest_23_rich_02 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.MediumArmor100PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.MediumArmor100PriceMultiplier
+
+# Medium Helmets | Armor Value: 75
+Items.$(mediumHelmet75):
+  $instances:
+    - { mediumHelmet75: Helmet_03_basic_01 }
+    - { mediumHelmet75: Helmet_03_basic_02 }
+    - { mediumHelmet75: Helmet_03_old_01 }
+    - { mediumHelmet75: Helmet_03_old_02 }
+    - { mediumHelmet75: Helmet_03_rich_01 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.MediumArmor75PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.MediumArmor75PriceMultiplier
+
+# Medium Helmets | Armor Value: 50
+Items.$(mediumHelmet50):
+  $instances:
+    - { mediumHelmet50: Helmet_08_basic_01 }
+    - { mediumHelmet50: Helmet_08_basic_02 }
+    - { mediumHelmet50: Helmet_08_basic_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.MediumArmor50PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.MediumArmor50PriceMultiplier
+
+# === LIGHT ARMOR ===
+
+# Light Helmets | Armor Value: 50
+Items.$(lightHelmet50):
+  $instances:
+    - { lightHelmet50: Q301_kurt_militia_h1 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.LightArmor50PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.LightArmor50PriceMultiplier
+
+# Light Armorvests | Armor Value: 50
+Items.$(lightVest50):
+  $instances:
+    - { lightVest50: Vest_07_basic_01 }
+    - { lightVest50: Vest_07_basic_02 }
+    - { lightVest50: Vest_07_basic_03 }
+    - { lightVest50: Vest_07_old_01 }
+    - { lightVest50: Vest_07_old_02 }
+    - { lightVest50: Vest_07_old_03 }
+    - { lightVest50: Vest_07_rich_01 }
+    - { lightVest50: Vest_07_rich_02 }
+    - { lightVest50: Vest_07_rich_03 }
+    - { lightVest50: Vest_14_basic_01 }
+    - { lightVest50: Vest_14_basic_02 }
+    - { lightVest50: Vest_14_old_01 }
+    - { lightVest50: Vest_14_old_02 }
+    - { lightVest50: Vest_14_rich_01 }
+    - { lightVest50: Vest_14_rich_02 }
+    - { lightVest50: Vest_20_basic_01 }
+    - { lightVest50: Vest_20_basic_02 }
+    - { lightVest50: Vest_20_old_01 }
+    - { lightVest50: Vest_20_old_02 }
+    - { lightVest50: Vest_20_rich_01 }
+    - { lightVest50: Vest_20_rich_02 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.LightArmor50PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.LightArmor50PriceMultiplier
+
+# Light Helmets | Armor Value: 25
+Items.$(lightHelmet25):
+  $instances:
+    - { lightHelmet25: Helmet_12_basic_01 }
+    - { lightHelmet25: Helmet_12_basic_02 }
+    - { lightHelmet25: Helmet_12_basic_03 }
+    - { lightHelmet25: Helmet_12_basic_04 }
+    - { lightHelmet25: Helmet_12_old_01 }
+    - { lightHelmet25: Helmet_12_old_02 }
+    - { lightHelmet25: Helmet_12_old_03 }
+    - { lightHelmet25: Helmet_12_old_04 }
+    - { lightHelmet25: Helmet_12_rich_01 }
+    - { lightHelmet25: Helmet_12_rich_02 }
+    - { lightHelmet25: Helmet_12_rich_03 }
+    - { lightHelmet25: Helmet_12_rich_04 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.LightArmor25PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.LightArmor25PriceMultiplier
+
+# === UNCLASSIFIED ARMOR ===
+
+# Unclassified Armor | Armor Value: +5 ~ +25
+Items.$(unclassifiedArmor):
+  $instances:
+    - { unclassifiedArmor: Cop_01_Set_Jacket }
+    - { unclassifiedArmor: Q115_Custom_Predator_Armor }
+  buyPrice:
+    - !append-once CyberPNK.Prices.LightArmor25PriceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.LightArmor25PriceMultiplier
+
+# === BONUSES ===
+# Carry Capacity | Value: +5, +10, +15
+Items.$(carryBonus):
+  $instances:
+    - { carryBonus: Vest_21_basic_01 }
+    - { carryBonus: Vest_21_basic_02 }
+    - { carryBonus: Vest_21_basic_03 }
+    - { carryBonus: Vest_21_basic_04 }
+    - { carryBonus: Vest_21_old_01 }
+    - { carryBonus: Vest_21_old_02 }
+    - { carryBonus: Vest_21_old_03 }
+    - { carryBonus: Vest_21_old_04 }
+    - { carryBonus: Vest_21_rich_01 }
+    - { carryBonus: Vest_21_rich_02 }
+    - { carryBonus: Vest_21_rich_03 }
+    - { carryBonus: Vest_21_rich_04 }
+    - { carryBonus: Vest_23_basic_03 }  # carry +10
+    - { carryBonus: Vest_23_old_01 }  # carry +10
+    - { carryBonus: Vest_23_rich_01 }  # carry +10
+    - { carryBonus: Vest_23_rich_02 }  # carry +10
+    - { carryBonus: Vest_24_basic_01 }  # carry +15
+    - { carryBonus: Vest_24_basic_02 }  # carry +15
+    - { carryBonus: Vest_24_basic_03 }  # carry +15
+    - { carryBonus: Vest_24_basic_04 }  # carry +15
+    - { carryBonus: Vest_24_basic_05 }  # carry +15
+    - { carryBonus: Vest_24_old_01 }  # carry +15
+    - { carryBonus: Vest_24_old_02 }  # carry +15
+    - { carryBonus: Vest_24_old_03 }  # carry +15
+    - { carryBonus: Vest_24_old_04 }  # carry +15
+    - { carryBonus: Vest_24_rich_01 }  # carry +15
+    - { carryBonus: Vest_24_rich_02 }  # carry +15
+    - { carryBonus: Vest_24_rich_03 }  # carry +15
+  buyPrice:
+    - !append-once CyberPNK.Prices.CarryCapacityMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.CarryCapacityMultiplier
+
+# Night Vision
+Items.$(nightVisionBonus):
+  $instances:
+    - { nightVisionBonus: Helmet_08_basic_01 }
+    - { nightVisionBonus: Helmet_08_basic_02 }
+    - { nightVisionBonus: Helmet_08_basic_03 }
+    - { nightVisionBonus: Helmet_08_basic_04 }
+    - { nightVisionBonus: Helmet_08_old_01 }
+    - { nightVisionBonus: Helmet_08_old_02 }
+    - { nightVisionBonus: Helmet_08_old_03 }
+    - { nightVisionBonus: Helmet_08_rich_01 }
+    - { nightVisionBonus: Helmet_08_rich_02 }
+    - { nightVisionBonus: Helmet_08_rich_03 }
+    - { nightVisionBonus: Helmet_08_rich_04 }
+    - { nightVisionBonus: Helmet_09_basic_03 }
+    - { nightVisionBonus: Helmet_09_old_01 }
+    - { nightVisionBonus: Helmet_09_rich_01 }
+    - { nightVisionBonus: Helmet_09_rich_02 }
+    - { nightVisionBonus: Helmet_09_rich_03 }
+    - { nightVisionBonus: Helmet_09_rich_04 }
+    - { nightVisionBonus: Helmet_09_rich_05 }
+    - { nightVisionBonus: Helmet_10_basic_01 }
+    - { nightVisionBonus: Helmet_10_basic_02 }
+    - { nightVisionBonus: Helmet_10_basic_03 }
+    - { nightVisionBonus: Helmet_10_basic_04 }
+    - { nightVisionBonus: Helmet_10_old_01 }
+    - { nightVisionBonus: Helmet_10_old_02 }
+    - { nightVisionBonus: Helmet_10_old_03 }
+    - { nightVisionBonus: Helmet_10_rich_01 }
+    - { nightVisionBonus: Helmet_10_rich_02 }
+    - { nightVisionBonus: Helmet_10_rich_03 }
+    - { nightVisionBonus: Helmet_10_rich_04 }
+    - { nightVisionBonus: Helmet_11_basic_01 }
+    - { nightVisionBonus: Helmet_11_basic_02 }
+    - { nightVisionBonus: Helmet_11_basic_03 }
+    - { nightVisionBonus: Helmet_11_old_01 }
+    - { nightVisionBonus: Helmet_11_old_02 }
+    - { nightVisionBonus: Helmet_11_old_03 }
+    - { nightVisionBonus: Helmet_11_rich_01 }
+    - { nightVisionBonus: Helmet_11_rich_02 }
+    - { nightVisionBonus: Helmet_11_rich_03 }
+    - { nightVisionBonus: Helmet_12_rich_02 }
+    - { nightVisionBonus: Helmet_12_rich_03 }
+    - { nightVisionBonus: Helmet_12_rich_04 }
+    - { nightVisionBonus: Tech_04_basic_01 }
+    - { nightVisionBonus: Tech_04_basic_02 }
+    - { nightVisionBonus: Tech_04_basic_03 }
+    - { nightVisionBonus: Tech_04_basic_04 }
+    - { nightVisionBonus: Tech_04_old_01 }
+    - { nightVisionBonus: Tech_04_old_02 }
+    - { nightVisionBonus: Tech_04_rich_01 }
+    - { nightVisionBonus: Tech_04_rich_02 }
+    - { nightVisionBonus: Tech_04_rich_03 }
+    - { nightVisionBonus: Tech_04_rich_04 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.NightVisionMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.NightVisionMultiplier
+
+# Thermal Vision
+Items.$(thermalVisionBonus):
+  $instances:
+    - { thermalVisionBonus: Helmet_10_basic_01 }
+    - { thermalVisionBonus: Helmet_10_basic_02 }
+    - { thermalVisionBonus: Helmet_10_basic_03 }
+    - { thermalVisionBonus: Helmet_10_basic_04 }
+    - { thermalVisionBonus: Helmet_10_old_01 }
+    - { thermalVisionBonus: Helmet_10_old_02 }
+    - { thermalVisionBonus: Helmet_10_old_03 }
+    - { thermalVisionBonus: Helmet_10_rich_01 }
+    - { thermalVisionBonus: Helmet_10_rich_02 }
+    - { thermalVisionBonus: Helmet_10_rich_03 }
+    - { thermalVisionBonus: Helmet_10_rich_04 }
+    - { thermalVisionBonus: Helmet_11_basic_01 }
+    - { thermalVisionBonus: Helmet_11_basic_02 }
+    - { thermalVisionBonus: Helmet_11_basic_03 }
+    - { thermalVisionBonus: Helmet_11_old_01 }
+    - { thermalVisionBonus: Helmet_11_old_02 }
+    - { thermalVisionBonus: Helmet_11_old_03 }
+    - { thermalVisionBonus: Helmet_11_rich_01 }
+    - { thermalVisionBonus: Helmet_11_rich_02 }
+    - { thermalVisionBonus: Helmet_11_rich_03 }
+    - { thermalVisionBonus: Helmet_12_rich_03 }
+    - { thermalVisionBonus: Tech_04_rich_01 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.ThermalVisionMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.ThermalVisionMultiplier
+
+# Melee Reduction | Value: 3 ~ 7%
+Items.$(meleeReductionBonus):
+  $instances:
+    - { meleeReductionBonus: Helmet_01_basic_01 }
+    - { meleeReductionBonus: Helmet_01_basic_02 }
+    - { meleeReductionBonus: Helmet_01_basic_03 }
+    - { meleeReductionBonus: Helmet_01_old_01 }
+    - { meleeReductionBonus: Helmet_01_rich_01 }
+    - { meleeReductionBonus: Helmet_01_rich_02 }
+    - { meleeReductionBonus: Helmet_02_basic_01 }
+    - { meleeReductionBonus: Helmet_02_basic_02 }
+    - { meleeReductionBonus: Helmet_02_basic_03 }
+    - { meleeReductionBonus: Helmet_02_basic_04 }
+    - { meleeReductionBonus: Helmet_02_old_01 }
+    - { meleeReductionBonus: Helmet_02_old_02 }
+    - { meleeReductionBonus: Helmet_02_old_03 }
+    - { meleeReductionBonus: Helmet_02_old_04 }
+    - { meleeReductionBonus: Helmet_02_rich_01 }
+    - { meleeReductionBonus: Helmet_02_rich_02 }
+    - { meleeReductionBonus: Helmet_02_rich_03 }
+    - { meleeReductionBonus: Helmet_02_rich_04 }
+    - { meleeReductionBonus: Helmet_03_basic_01 }
+    - { meleeReductionBonus: Helmet_03_basic_02 }
+    - { meleeReductionBonus: Helmet_03_old_01 }
+    - { meleeReductionBonus: Helmet_03_old_02 }
+    - { meleeReductionBonus: Helmet_03_rich_01 }
+    - { meleeReductionBonus: Helmet_04_basic_01 }
+    - { meleeReductionBonus: Helmet_04_basic_02 }
+    - { meleeReductionBonus: Helmet_04_old_01 }
+    - { meleeReductionBonus: Helmet_04_old_02 }
+    - { meleeReductionBonus: Helmet_04_rich_01 }
+    - { meleeReductionBonus: Helmet_04_rich_02 }
+    - { meleeReductionBonus: Helmet_08_basic_01 }
+    - { meleeReductionBonus: Helmet_08_basic_02 }
+    - { meleeReductionBonus: Helmet_08_basic_03 }
+    - { meleeReductionBonus: Helmet_08_basic_04 }
+    - { meleeReductionBonus: Helmet_08_old_01 }
+    - { meleeReductionBonus: Helmet_08_old_02 }
+    - { meleeReductionBonus: Helmet_08_old_03 }
+    - { meleeReductionBonus: Helmet_08_rich_01 }
+    - { meleeReductionBonus: Helmet_08_rich_02 }
+    - { meleeReductionBonus: Helmet_08_rich_03 }
+    - { meleeReductionBonus: Helmet_08_rich_04 }
+    - { meleeReductionBonus: Helmet_12_basic_01 }
+    - { meleeReductionBonus: Helmet_12_basic_02 }
+    - { meleeReductionBonus: Helmet_12_basic_03 }
+    - { meleeReductionBonus: Helmet_12_basic_04 }
+    - { meleeReductionBonus: Helmet_12_old_01 }
+    - { meleeReductionBonus: Helmet_12_old_02 }
+    - { meleeReductionBonus: Helmet_12_old_03 }
+    - { meleeReductionBonus: Helmet_12_old_04 }
+    - { meleeReductionBonus: Helmet_12_rich_01 }
+    - { meleeReductionBonus: Helmet_12_rich_02 }
+    - { meleeReductionBonus: Helmet_12_rich_03 }
+    - { meleeReductionBonus: Helmet_12_rich_04 }
+    - { meleeReductionBonus: Q301_kurt_militia_h1 }
+    - { meleeReductionBonus: SQ030_MaxTac_Helmet }
+    - { meleeReductionBonus: Twitch_Drop_Specs }
+  buyPrice:
+    - !append-once CyberPNK.Prices.MeleeReductionMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.MeleeReductionMultiplier
+
+# Explosive Reduction | Value: 2 ~ 6%
+Items.$(explosiveReductionBonus):
+  $instances:
+    - { explosiveReductionBonus: Helmet_11_basic_01 }
+    - { explosiveReductionBonus: Helmet_11_basic_02 }
+    - { explosiveReductionBonus: Helmet_11_basic_03 }
+    - { explosiveReductionBonus: Helmet_11_old_01 }
+    - { explosiveReductionBonus: Helmet_11_old_02 }
+    - { explosiveReductionBonus: Helmet_11_old_03 }
+    - { explosiveReductionBonus: Helmet_11_rich_01 }
+    - { explosiveReductionBonus: Helmet_11_rich_02 }
+    - { explosiveReductionBonus: Helmet_11_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.ExplosiveReductionMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.ExplosiveReductionMultiplier
+
+# Enemy Quickhack Upload Time | Value: 3 ~ 15%
+Items.$(enemyUploadTimeBonus):
+  $instances:
+    - { enemyUploadTimeBonus: Helmet_10_basic_01 }
+    - { enemyUploadTimeBonus: Helmet_10_basic_02 }
+    - { enemyUploadTimeBonus: Helmet_10_basic_03 }
+    - { enemyUploadTimeBonus: Helmet_10_basic_04 }
+    - { enemyUploadTimeBonus: Helmet_10_old_01 }
+    - { enemyUploadTimeBonus: Helmet_10_old_02 }
+    - { enemyUploadTimeBonus: Helmet_10_old_03 }
+    - { enemyUploadTimeBonus: Helmet_10_rich_01 }
+    - { enemyUploadTimeBonus: Helmet_10_rich_02 }
+    - { enemyUploadTimeBonus: Helmet_10_rich_03 }
+    - { enemyUploadTimeBonus: Helmet_10_rich_04 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.EnemyUploadTimeMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.EnemyUploadTimeMultiplier
+
+# Reload Time Reduction | Value: 4 ~ 8%
+Items.$(reloadTimeBonus):
+  $instances:
+    - { reloadTimeBonus: Vest_06_basic_01 }
+    - { reloadTimeBonus: Vest_06_basic_02 }
+    - { reloadTimeBonus: Vest_06_old_01 }
+    - { reloadTimeBonus: Vest_06_old_02 }
+    - { reloadTimeBonus: Vest_06_rich_01 }
+    - { reloadTimeBonus: Vest_06_rich_02 }
+    - { reloadTimeBonus: Vest_06_rich_03 }
+    - { reloadTimeBonus: Vest_06_rich_04 }
+    - { reloadTimeBonus: Vest_08_basic_01 }
+    - { reloadTimeBonus: Vest_08_basic_02 }
+    - { reloadTimeBonus: Vest_08_old_01 }
+    - { reloadTimeBonus: Vest_08_old_02 }
+    - { reloadTimeBonus: Vest_08_rich_01 }
+    - { reloadTimeBonus: Vest_08_rich_02 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.ReloadTimeMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.ReloadTimeMultiplier
+
+# Enemy Visibility | Value: 3 ~ 7%
+Items.$(enemyVisibilityBonus):
+  $instances:
+    - { enemyVisibilityBonus: Balaclava_01_basic_01 }
+    - { enemyVisibilityBonus: Balaclava_01_basic_02 }
+    - { enemyVisibilityBonus: Balaclava_01_old_01 }
+    - { enemyVisibilityBonus: Balaclava_01_old_02 }
+    - { enemyVisibilityBonus: Balaclava_01_rich_01 }
+    - { enemyVisibilityBonus: Balaclava_01_rich_02 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_01 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_02 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_03 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_04 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_05 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_06 }
+    - { enemyVisibilityBonus: Balaclava_02_basic_07 }
+    - { enemyVisibilityBonus: Balaclava_02_old_01 }
+    - { enemyVisibilityBonus: Balaclava_02_old_02 }
+    - { enemyVisibilityBonus: Balaclava_02_old_03 }
+    - { enemyVisibilityBonus: Balaclava_02_old_04 }
+    - { enemyVisibilityBonus: Balaclava_02_old_05 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.EnemyVisibilityMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.EnemyVisibilityMultiplier
+
+# Weapon Zoom | Value: +0.07 ~ +0.15
+Items.$(weaponZoomBonus):
+  $instances:
+    - { weaponZoomBonus: Tech_01_basic_01 }
+    - { weaponZoomBonus: Tech_01_basic_02 }
+    - { weaponZoomBonus: Tech_01_old_01 }
+    - { weaponZoomBonus: Tech_01_rich_01 }
+    - { weaponZoomBonus: Tech_01_rich_02 }
+    - { weaponZoomBonus: Visor_02_basic_01 }
+    - { weaponZoomBonus: Visor_02_basic_02 }
+    - { weaponZoomBonus: Visor_02_basic_03 }
+    - { weaponZoomBonus: Visor_02_old_01 }
+    - { weaponZoomBonus: Visor_02_old_02 }
+    - { weaponZoomBonus: Visor_02_rich_01 }
+    - { weaponZoomBonus: Visor_02_rich_02 }
+    - { weaponZoomBonus: Visor_02_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.WeaponZoomMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.WeaponZoomMultiplier
+
+# Quickhack Upload Time Reduction | Value: 4 ~ 10%
+Items.$(quickhackUploadBonus):
+  $instances:
+    - { quickhackUploadBonus: Tech_02_basic_01 }
+    - { quickhackUploadBonus: Tech_02_basic_02 }
+    - { quickhackUploadBonus: Tech_02_old_01 }
+    - { quickhackUploadBonus: Tech_02_rich_01 }
+    - { quickhackUploadBonus: Tech_02_rich_02 }
+    - { quickhackUploadBonus: Visor_01_basic_01 }
+    - { quickhackUploadBonus: Visor_01_basic_02 }
+    - { quickhackUploadBonus: Visor_01_basic_03 }
+    - { quickhackUploadBonus: Visor_01_basic_04 }
+    - { quickhackUploadBonus: Visor_01_basic_05 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.QuickhackUploadTimeMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.QuickhackUploadTimeMultiplier
+
+# Quickhack Damage Resistance | Value: 7 ~ 15%
+Items.$(quickhackResistanceBonus):
+  $instances:
+    - { quickhackResistanceBonus: TightJumpsuit_01_basic_01 }
+    - { quickhackResistanceBonus: TightJumpsuit_01_basic_02 }
+    - { quickhackResistanceBonus: TightJumpsuit_01_old_01 }
+    - { quickhackResistanceBonus: TightJumpsuit_01_old_02 }
+    - { quickhackResistanceBonus: TightJumpsuit_01_rich_01 }
+    - { quickhackResistanceBonus: TightJumpsuit_01_rich_02 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.QuickhackDamageResistanceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.QuickhackDamageResistanceMultiplier
+
+# Chemical Resistance | Value: 10 ~ 20%
+Items.$(chemicalResistanceBonus):
+  $instances:
+    - { chemicalResistanceBonus: Mask_02_basic_01 }
+    - { chemicalResistanceBonus: Mask_02_basic_02 }
+    - { chemicalResistanceBonus: Mask_02_old_01 }
+    - { chemicalResistanceBonus: Mask_02_old_02 }
+    - { chemicalResistanceBonus: Mask_02_old_03 }
+    - { chemicalResistanceBonus: Mask_02_rich_01 }
+    - { chemicalResistanceBonus: Mask_02_rich_02 }
+    - { chemicalResistanceBonus: SQ004_RaffenShiv_Mask }
+  buyPrice:
+    - !append-once CyberPNK.Prices.ChemicalResistanceMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.ChemicalResistanceMultiplier
+
+# Health Item Recharge | Value: 0.8 ~ 4%
+Items.$(healthItemRechargeBonus):
+  $instances:
+    - { healthItemRechargeBonus: Vest_24_basic_01 }
+    - { healthItemRechargeBonus: Vest_24_basic_02 }
+    - { healthItemRechargeBonus: Vest_24_basic_03 }
+    - { healthItemRechargeBonus: Vest_24_basic_04 }
+    - { healthItemRechargeBonus: Vest_24_basic_05 }
+    - { healthItemRechargeBonus: Vest_24_old_01 }
+    - { healthItemRechargeBonus: Vest_24_old_02 }
+    - { healthItemRechargeBonus: Vest_24_old_03 }
+    - { healthItemRechargeBonus: Vest_24_old_04 }
+    - { healthItemRechargeBonus: Vest_24_rich_01 }
+    - { healthItemRechargeBonus: Vest_24_rich_02 }
+    - { healthItemRechargeBonus: Vest_24_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.HealthItemRechargeMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.HealthItemRechargeMultiplier
+
+# Grenade Recharge | Value: 2 ~ 6%
+Items.$(grenadeRechargeBonus):
+  $instances:
+    - { grenadeRechargeBonus: Vest_23_basic_01 }
+    - { grenadeRechargeBonus: Vest_23_basic_02 }
+    - { grenadeRechargeBonus: Vest_23_basic_03 }
+    - { grenadeRechargeBonus: Vest_23_basic_04 }
+    - { grenadeRechargeBonus: Vest_23_old_01 }
+    - { grenadeRechargeBonus: Vest_23_old_02 }
+    - { grenadeRechargeBonus: Vest_23_old_03 }
+    - { grenadeRechargeBonus: Vest_23_old_04 }
+    - { grenadeRechargeBonus: Vest_23_rich_01 }
+    - { grenadeRechargeBonus: Vest_23_rich_02 }
+    - { grenadeRechargeBonus: Vest_23_rich_03 }
+  buyPrice:
+    - !append-once CyberPNK.Prices.GrenadeRechargeTimeMultiplier
+  sellPrice:
+    - !append-once CyberPNK.Prices.GrenadeRechargeTimeMultiplier

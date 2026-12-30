@@ -3,122 +3,122 @@ CyberPNK.Prices.LightArmor25PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.05
 
 CyberPNK.Prices.LightArmor50PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.10
 
 CyberPNK.Prices.MediumArmor50PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.MediumArmor75PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.20
 
 CyberPNK.Prices.MediumArmor100PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.25
 
 CyberPNK.Prices.HeavyArmor150PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.50
 
 CyberPNK.Prices.HeavyArmor200PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.75
 
 CyberPNK.Prices.HeavyArmor300PriceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 2.00
 
 # Bonus price multipliers.
 CyberPNK.Prices.CarryCapacityMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.ChemicalResistanceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.EnemyUploadTimeMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.1
 
 CyberPNK.Prices.EnemyVisibilityMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.1
 
 CyberPNK.Prices.ExplosiveReductionMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.MeleeReductionMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.NightVisionMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.ReloadTimeMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.1
 
 CyberPNK.Prices.QuickhackUploadTimeMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.1
 
 CyberPNK.Prices.QuickhackDamageResistanceMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.1
 
 CyberPNK.Prices.ThermalVisionMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.15
 
 CyberPNK.Prices.WeaponZoomMultiplier:
   $type: ConstantStatModifier
   statType: BaseStats.Price
   modifierType: Multiplier
-  value: 1.0
+  value: 1.05
 
 # Unused??
 CyberPNK.Prices.HealthItemRechargeMultiplier:

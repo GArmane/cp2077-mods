@@ -1,13 +1,3 @@
-# === GRENADES ===
-#
-# WEIGHTS
-# General
-CyberPNK.Weights.Grenade:
-  $type: gamedataConstantStatModifier_Record
-  value: 0.8
-  modifierType: Additive
-  statType: BaseStats.Weight
-
 # === Grenade Ozob ===
 Items.GrenadeOzobsNose:
   statModifiers:

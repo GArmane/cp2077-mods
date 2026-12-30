@@ -1,0 +1,319 @@
+# === ALCOHOL ===
+# Alcohol: Small Bottle (450 ml)
+CyberPNK.Weights.Alcohol.SmallBottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Alcohol: Normal Bottle (750 ml)
+CyberPNK.Weights.Alcohol.NormalBottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.5
+
+# Alcohol: Can
+CyberPNK.Weights.Alcohol.Can:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Alcohol: Crate
+CyberPNK.Weights.Alcohol.Crate:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 4
+
+# === DRINKS ===
+# Drinks: Can
+CyberPNK.Weights.Drinks.Can:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Drinks: Bottle
+CyberPNK.Weights.Drinks.Bottle:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.5
+
+# Drinks: Cup
+CyberPNK.Weights.Drinks.Cup:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# === FOODS ===
+# Food: Small (snacks)
+CyberPNK.Weights.Food.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Food: Medium (packaged food, sandwiches, etc.)
+CyberPNK.Weights.Food.Medium:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.5
+
+# Food: Large (meals)
+CyberPNK.Weights.Food.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.5
+
+# === GRENADES ===
+CyberPNK.Weights.Grenade:
+  $type: gamedataConstantStatModifier_Record
+  value: 0.8
+  modifierType: Additive
+  statType: BaseStats.Weight
+
+# === JUNK ===
+# Junk: tiny (trinkets)
+CyberPNK.Weights.Junk.Tiny:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.1
+
+# Junk: small (fits on your hand)
+CyberPNK.Weights.Junk.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Junk: Medium (tools, bottles, cans)
+CyberPNK.Weights.Junk.Medium:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Junk: Large (bulky)
+CyberPNK.Weights.Junk.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.0
+
+# === JEWELLRY ===
+# Jewellery: Small (rings, earrings, pins)
+CyberPNK.Weights.Jewellery.Small:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+# Jewellery: Large (necklaces, bracelets, watches)
+CyberPNK.Weights.Jewellery.Large:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.3
+
+# === MEDICATIONS ===
+# Medication: Inhaler
+CyberPNK.Weights.Medication.Inhaler:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Medication: Injector
+CyberPNK.Weights.Medication.Injector:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Medication: Small Booster
+CyberPNK.Weights.Medication.SmallBooster:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Medication: Large Booster
+CyberPNK.Weights.Medication.LargeBooster:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.0
+
+# Medication: Booster Kit
+CyberPNK.Weights.Medication.BoosterKit:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 3.5
+
+# Medication: Edgerunners Mod
+CyberPNK.Weights.Medication.EdgerunnerNeuroblocker:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.2
+
+# Medication: Injuries Mod
+CyberPNK.Weights.Medication.InjuriesMedKit:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 3.5
+
+CyberPNK.Weights.Medication.InjuriesPainBlockers:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+CyberPNK.Weights.Medication.InjuriesPainkiller:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# === MODIFICATIONS ===
+# Scopes: Short Scopes
+CyberPNK.Weights.Scopes.Short:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Scopes: Long Scopes
+CyberPNK.Weights.Scopes.Long:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Scopes: Sniper Rifle Scopes
+CyberPNK.Weights.Scopes.Sniper:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.5
+
+# Muzzles: Silencers
+CyberPNK.Weights.Muzzles.Silencer:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 2.0
+
+# Muzzles: Handgun Muzzle Brakes
+CyberPNK.Weights.Muzzles.HandgunMuzzleBrake:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 0.5
+
+# Muzzles: Shoulderarm Muzzle Brakes
+CyberPNK.Weights.Muzzles.ShoulderarmMuzzleBrake:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: General Weapon Mods
+CyberPNK.Weights.Modifications.General:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Ranged Weapon Mods
+CyberPNK.Weights.Modifications.Ranged:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Melee Weapon Mods
+CyberPNK.Weights.Modifications.Melee:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Power Weapon Mods
+CyberPNK.Weights.Modifications.Power:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Smart Weapon Mods
+CyberPNK.Weights.Modifications.Smart:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Tech Weapon Mods
+CyberPNK.Weights.Modifications.Tech:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Blade Weapon Mods
+CyberPNK.Weights.Modifications.Blade:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Blunt Weapon Mods
+CyberPNK.Weights.Modifications.Blunt:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Throwable Weapon Mods
+CyberPNK.Weights.Modifications.Throwable:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: AR / SMG / LMG Mods
+CyberPNK.Weights.Modifications.ARSMGLMG:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Pistol / Revolver Mods
+CyberPNK.Weights.Modifications.PistolRevolver:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Shotgun Mods
+CyberPNK.Weights.Modifications.Shotgun:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0
+
+# Modifications: Sniper / Precision Rifle Mods
+CyberPNK.Weights.Modifications.SniperPrecision:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.Weight
+  value: 1.0

@@ -1,0 +1,11 @@
+Injuries.MedKit:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesMedKit
+
+Injuries.ConcussionPill:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesPainBlockers
+
+Injuries.Painkiller:
+  statModifiers:
+    - !append-once CyberPNK.Weights.Medication.InjuriesPainkiller

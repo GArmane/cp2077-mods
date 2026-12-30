@@ -1,9 +1,3 @@
-CyberPNK.Weights.Medication.EdgerunnerNeuroblocker:
-  $type: gamedataConstantStatModifier_Record
-  modifierType: Additive
-  statType: BaseStats.Weight
-  value: 0.2
-
 Items.ripperdoc_med:
     statModifiers:
     - !append-once CyberPNK.Weights.Medication.EdgerunnerNeuroblocker
